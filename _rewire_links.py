@@ -11,17 +11,17 @@ INDEX = ROOT / "index.html"
 # external URL  ->  local case study path
 MAP = [
     ("https://datageoparana.github.io",                      "projects/datageo-parana.html"),
-    ("https://avnergomes.github.io/vbp-parana/",             "projects/vbp-parana.html"),
+    ("https://datageoparana.github.io/vbp-parana/",             "projects/vbp-parana.html"),
     ("https://avnergomes.github.io/dsmarket-dashboard/",     "projects/dsmarket.html"),
     ("https://avnergomes.github.io/DesArts-webGIS/",         "projects/des-arts-webgis.html"),
     ("https://aguasegura.github.io/mapainterativo/index.html","projects/agua-segura.html"),
-    ("https://avnergomes.github.io/precos-de-terras",        "projects/precos-de-terras.html"),
-    ("https://avnergomes.github.io/precos-florestais",       "projects/precos-florestais.html"),
-    ("https://avnergomes.github.io/credito-rural-parana/",   "projects/credito-rural-parana.html"),
-    ("https://avnergomes.github.io/comexstat-parana/",       "projects/comexstat-parana.html"),
-    ("https://avnergomes.github.io/emprego-agro-parana/",    "projects/emprego-agro-parana.html"),
-    ("https://avnergomes.github.io/censo-parana/",           "projects/censo-parana.html"),
-    ("https://avnergomes.github.io/precos-diarios/",         "projects/precos-diarios.html"),
+    ("https://datageoparana.github.io/precos-de-terras",        "projects/precos-de-terras.html"),
+    ("https://datageoparana.github.io/precos-florestais",       "projects/precos-florestais.html"),
+    ("https://datageoparana.github.io/credito-rural-parana/",   "projects/credito-rural-parana.html"),
+    ("https://datageoparana.github.io/comexstat-parana/",       "projects/comexstat-parana.html"),
+    ("https://datageoparana.github.io/emprego-agro-parana/",    "projects/emprego-agro-parana.html"),
+    ("https://datageoparana.github.io/censo-parana/",           "projects/censo-parana.html"),
+    ("https://datageoparana.github.io/precos-diarios/",         "projects/precos-diarios.html"),
 ]
 
 html = INDEX.read_text(encoding="utf-8")
