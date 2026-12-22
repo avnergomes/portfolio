@@ -1,0 +1,68 @@
+/* Subset of Font Awesome Free 6.4.0 (icons: CC BY 4.0, fonts: SIL OFL 1.1), only the glyphs this site uses.
+ * Added a new icon? Rebuild the subset, or it will show as an empty box. */
+@font-face{font-family:"Font Awesome 6 Free";font-weight:900;font-display:block;src:url("../assets/fonts/fa-solid.woff2") format("woff2")}
+@font-face{font-family:"Font Awesome 6 Brands";font-weight:400;font-display:block;src:url("../assets/fonts/fa-brands.woff2") format("woff2")}
+.fas,.fa-solid,.fab,.fa-brands{display:inline-block;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased}
+.fas,.fa-solid{font-family:"Font Awesome 6 Free";font-weight:900}
+.fab,.fa-brands{font-family:"Font Awesome 6 Brands";font-weight:400}
+.fa-ad::before{content:"\f641"}
+.fa-arrow-left::before{content:"\f060"}
+.fa-arrow-right::before{content:"\f061"}
+.fa-arrow-up-right-from-square::before{content:"\f08e"}
+.fa-award::before{content:"\f559"}
+.fa-brain::before{content:"\f5dc"}
+.fa-briefcase::before{content:"\f0b1"}
+.fa-bullhorn::before{content:"\f0a1"}
+.fa-calendar::before{content:"\f133"}
+.fa-car-burst::before{content:"\f5e1"}
+.fa-chart-area::before{content:"\f1fe"}
+.fa-chart-bar::before{content:"\f080"}
+.fa-chart-column::before{content:"\e0e3"}
+.fa-chart-line::before{content:"\f201"}
+.fa-chart-pie::before{content:"\f200"}
+.fa-check-circle::before{content:"\f058"}
+.fa-chevron-down::before{content:"\f078"}
+.fa-city::before{content:"\f64f"}
+.fa-code-branch::before{content:"\f126"}
+.fa-cube::before{content:"\f1b2"}
+.fa-database::before{content:"\f1c0"}
+.fa-dice::before{content:"\f522"}
+.fa-envelope::before{content:"\f0e0"}
+.fa-external-link-alt::before{content:"\f35d"}
+.fa-file-alt::before{content:"\f15c"}
+.fa-file-signature::before{content:"\f573"}
+.fa-folder::before{content:"\f07b"}
+.fa-github::before{content:"\f09b"}
+.fa-globe::before{content:"\f0ac"}
+.fa-globe-americas::before{content:"\f57d"}
+.fa-globe-europe::before{content:"\f7a2"}
+.fa-graduation-cap::before{content:"\f19d"}
+.fa-headset::before{content:"\f590"}
+.fa-helicopter::before{content:"\f533"}
+.fa-landmark::before{content:"\f66f"}
+.fa-language::before{content:"\f1ab"}
+.fa-leaf::before{content:"\f06c"}
+.fa-linkedin::before{content:"\f08c"}
+.fa-map::before{content:"\f279"}
+.fa-map-location-dot::before{content:"\f5a0"}
+.fa-map-marked-alt::before{content:"\f5a0"}
+.fa-map-marker-alt::before{content:"\f3c5"}
+.fa-mountain::before{content:"\f6fc"}
+.fa-paper-plane::before{content:"\f1d8"}
+.fa-project-diagram::before{content:"\f542"}
+.fa-road::before{content:"\f018"}
+.fa-route::before{content:"\f4d7"}
+.fa-satellite::before{content:"\f7bf"}
+.fa-satellite-dish::before{content:"\f7c0"}
+.fa-seedling::before{content:"\f4d8"}
+.fa-ship::before{content:"\f21a"}
+.fa-snowflake::before{content:"\f2dc"}
+.fa-star::before{content:"\f005"}
+.fa-table-columns::before{content:"\f0db"}
+.fa-tachometer-alt::before{content:"\f625"}
+.fa-train-subway::before{content:"\f239"}
+.fa-tree::before{content:"\f1bb"}
+.fa-users::before{content:"\f0c0"}
+.fa-users-cog::before{content:"\f509"}
+.fa-water::before{content:"\f773"}
+.fa-wine-glass-alt::before{content:"\f5ce"}

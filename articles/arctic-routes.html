@@ -15,11 +15,10 @@
     <meta property="og:description" content="47 years of daily sea-ice data, cell by cell, over the three Arctic corridors: the route across the Pole has never opened, the coastal route is capped by a 16 m seafloor, and the 'Ice Silk Road' headline gets its numbers checked.">
     <meta property="og:url" content="https://avnergomes.github.io/portfolio/articles/arctic-routes.html">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,300;9..144,400;9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="../assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/icons.css">
     <title>The New Map of Global Trade: Arctic Shipping Routes | Avner Gomes</title>
     <style>
         /* Per-article hero identity; body contrast is enforced by styles.css subpage overrides */
@@ -32,31 +31,29 @@
     </style>
 </head>
 <body class="subpage-body">
-    <nav class="navbar">
-        <div class="container">
+    <nav class="navbar" id="navbar" aria-label="Primary">
+        <div class="nav-container">
             <a href="../index.html" class="nav-logo">
-                <picture>
-                    <source srcset="../assets/logo1.webp" type="image/webp" />
-                    <img src="../assets/logo1.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                </picture>
-                <span class="logo-text">Avner Gomes</span>
+                <img src="../assets/logo1-96.webp" alt="Avner Gomes" class="logo-img" width="40" height="40">
             </a>
-            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-            <div class="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="../index.html#projects">Projects</a></li>
-                    <li><a href="../index.html#articles">Articles</a></li>
-                    <li><a href="../index.html#services">Services</a></li>
-                    <li><a href="../index.html#contact">Contact</a></li>
-                </ul>
-                <div class="nav-actions">
-                    <div class="language-selector">
-                        <button class="lang-btn active" data-lang="en">EN</button>
-                        <button class="lang-btn" data-lang="es">ES</button>
-                        <button class="lang-btn" data-lang="pt">PT</button>
-                    </div>
-                </div>
+            <div class="language-selector" role="group" aria-label="Language">
+                <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="es">ES</button>
+                <button type="button" class="lang-btn" data-lang="pt">PT</button>
             </div>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li class="nav-item"><a href="../index.html#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li class="nav-item"><a href="../index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                <li class="nav-item"><a href="../projects/index.html" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#articles" class="nav-link" data-i18n="nav.articles">Articles</a></li>
+                <li class="nav-item"><a href="../index.html#clients" class="nav-link" data-i18n="nav.clients">Clients</a></li>
+                <li class="nav-item"><a href="../index.html#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
@@ -285,10 +282,7 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="logo-mark">
-                        <picture>
-                            <source srcset="../assets/logo2.webp" type="image/webp" />
-                            <img src="../assets/logo2.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                        </picture>
+                        <img src="../assets/logo1-96.webp" alt="" class="logo-img" width="32" height="32" loading="lazy">
                         Avner Gomes
                     </div>
                     <p>Forest Engineer &amp; Data Scientist</p>
@@ -302,8 +296,8 @@
             <div class="footer-bottom"><p>&copy; <span id="current-year"></span> Avner Gomes. All rights reserved.</p></div>
         </div>
     </footer>
-    <script src="../js/translations.js"></script>
-    <script src="../js/main.js"></script>
+    <script defer src="../js/translations.js"></script>
+    <script defer src="../js/main.js"></script>
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
         (function () {

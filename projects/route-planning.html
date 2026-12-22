@@ -9,11 +9,10 @@
     <link rel="canonical" href="https://avnergomes.github.io/portfolio/projects/route-planning.html">
     <title>Route Planning Matrix | Avner Gomes</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="../assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/icons.css">
     <style>
         .project-hero { background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%); color: white; padding: 6rem 0 4rem; margin-top: 80px; }
         .project-hero .container { max-width: 900px; }
@@ -45,36 +44,35 @@
     </style>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
+    <nav class="navbar" id="navbar" aria-label="Primary">
+        <div class="nav-container">
             <a href="../index.html" class="nav-logo">
-                <picture>
-                    <source srcset="../assets/logo1.webp" type="image/webp" />
-                    <img src="../assets/logo1.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                </picture>
-                <span class="logo-text">Avner Gomes</span>
+                <img src="../assets/logo1-96.webp" alt="Avner Gomes" class="logo-img" width="40" height="40">
             </a>
-            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-            <div class="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="../index.html#projects" data-i18n="nav.projects">Projects</a></li>
-                    <li><a href="../index.html#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="../index.html#contact" data-i18n="nav.contact">Contact</a></li>
-                </ul>
-                <div class="nav-actions">
-                    <div class="language-selector">
-                        <button class="lang-btn active" data-lang="en">EN</button>
-                        <button class="lang-btn" data-lang="es">ES</button>
-                        <button class="lang-btn" data-lang="pt">PT</button>
-                    </div>
-                </div>
+            <div class="language-selector" role="group" aria-label="Language">
+                <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="es">ES</button>
+                <button type="button" class="lang-btn" data-lang="pt">PT</button>
             </div>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li class="nav-item"><a href="../index.html#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li class="nav-item"><a href="../index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                <li class="nav-item"><a href="../projects/index.html" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#articles" class="nav-link" data-i18n="nav.articles">Articles</a></li>
+                <li class="nav-item"><a href="../index.html#clients" class="nav-link" data-i18n="nav.clients">Clients</a></li>
+                <li class="nav-item"><a href="../index.html#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
     <section class="project-hero">
         <div class="container">
-            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="project.backToProjects">Back to Projects</span></a>
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="project.backToProjects">Back to Projects</span></a>
             <h1 data-i18n="project9.pageTitle">Distance & Duration Matrix for Route Planning</h1>
             <p class="subtitle" data-i18n="project9.heroDesc">Road distance and driving time between 1,671 customer addresses, replacing straight-line estimates in a service company's daily planning.</p>
             <div class="project-meta">
@@ -146,7 +144,7 @@
             </div>
 
             <div style="text-align: center; margin-top: 3rem;">
-                <a href="../index.html#projects" class="btn btn-primary"><i class="fas fa-arrow-left"></i><span data-i18n="project.backToProjects">Back to Projects</span></a>
+                <a href="index.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i><span data-i18n="project.backToProjects">Back to Projects</span></a>
             </div>
         </div>
     </section>
@@ -156,10 +154,7 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="logo-mark">
-                        <picture>
-                            <source srcset="../assets/logo2.webp" type="image/webp" />
-                            <img src="../assets/logo2.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                        </picture>
+                        <img src="../assets/logo1-96.webp" alt="" class="logo-img" width="32" height="32" loading="lazy">
                         Avner Gomes
                     </div>
                     <p data-i18n="footer.tagline">Forest Engineer & Data Scientist</p>
@@ -167,13 +162,13 @@
                 <div class="footer-social">
                     <a href="https://github.com/avnergomes" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/avnergomes" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:avnergomes@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="mailto:avnerpaesgomes@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
-            <div class="footer-bottom"><p>&copy; 2025 Avner Gomes. <span data-i18n="footer.rights">All rights reserved.</span></p></div>
+            <div class="footer-bottom"><p>&copy; 2026 Avner Gomes. <span data-i18n="footer.rights">All rights reserved.</span></p></div>
         </div>
     </footer>
-    <script src="../js/translations.js"></script>
-    <script src="../js/main.js"></script>
+    <script defer src="../js/translations.js"></script>
+    <script defer src="../js/main.js"></script>
 </body>
 </html>
