@@ -254,12 +254,12 @@
   /* ============ HERO REVEAL TIMELINE ============ */
   function initHeroReveal() {
     var tl = gsap.timeline({ defaults: { ease: 'power3.out', duration: 0.9 } });
-    tl.to('.hero-greeting', { opacity: 1, y: 0 }, 0.1)
-      .to('.hero-title', { opacity: 1, y: 0, duration: 1.1 }, 0.3)
-      .to('.hero-subtitle', { opacity: 1, y: 0 }, 0.5)
-      .to('.hero-description', { opacity: 1, y: 0 }, 0.7)
-      .to('.hero-buttons', { opacity: 1, y: 0 }, 0.9)
-      .to('.hero-image', { opacity: 1, scale: 1, duration: 1.2, ease: 'expo.out' }, 0.4);
+    tl.to('.hero-greeting', { y: 0 }, 0.1)
+      .to('.hero-title', { y: 0, duration: 1.1 }, 0.3)
+      .to('.hero-subtitle', { y: 0 }, 0.5)
+      .to('.hero-description', { y: 0 }, 0.7)
+      .to('.hero-buttons', { y: 0 }, 0.9)
+      .to('.hero-image', { scale: 1, duration: 1.2, ease: 'expo.out' }, 0.4);
   }
 
   /* ============ SCROLL CUE — fade out on first descent ============ */

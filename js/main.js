@@ -11,6 +11,9 @@ const projectCards = document.querySelectorAll('.project-card');
 // Priority: ?lang= URL param (for hreflang and deep links) > localStorage > default 'en'
 const _urlLang = new URLSearchParams(window.location.search).get('lang');
 const _allowedLangs = ['en', 'pt', 'es'];
+if (_urlLang && _allowedLangs.includes(_urlLang)) {
+    localStorage.setItem('language', _urlLang); // keep the language on the next page
+}
 let currentLang = (_urlLang && _allowedLangs.includes(_urlLang))
     ? _urlLang
     : (localStorage.getItem('language') || 'en');
@@ -22,7 +25,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollEffects();
     initProjectFilters();
     initCurrentYear();
-    initA11yLabels();
     // Reveal animations + smooth scrolling are owned by js/cinematic.js
     // (GSAP + Lenis). main.js no longer drives scroll motion to avoid conflicts.
     initVisitorCounter();
@@ -84,18 +86,26 @@ function getNestedTranslation(obj, key) {
 
 // ===== Navigation =====
 function initNavigation() {
-    // Mobile menu toggle
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        navToggle.classList.toggle('active');
-    });
+    if (!navToggle || !navMenu) return;
 
-    // Close mobile menu on link click
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            navMenu.classList.remove('active');
-            navToggle.classList.remove('active');
-        });
+    const setMenu = open => {
+        navMenu.classList.toggle('active', open);
+        navToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    navToggle.addEventListener('click', () => {
+        setMenu(navToggle.getAttribute('aria-expanded') !== 'true');
+    });
+    navLinks.forEach(link => link.addEventListener('click', () => setMenu(false)));
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+            setMenu(false);
+            navToggle.focus();
+        }
+    });
+    document.addEventListener('click', event => {
+        if (!event.target.closest('.navbar')) setMenu(false);
     });
 
     // Active link on scroll
@@ -123,6 +133,7 @@ function initNavigation() {
 // ===== Scroll Effects =====
 function initScrollEffects() {
     // Navbar background on scroll
+    if (!navbar) return;
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
@@ -140,8 +151,10 @@ function initProjectFilters() {
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             // Update active button
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            filterBtns.forEach(b => {
+                b.classList.toggle('active', b === btn);
+                b.setAttribute('aria-pressed', String(b === btn));
+            });
 
             const filter = btn.dataset.filter;
 
@@ -156,21 +169,6 @@ function initProjectFilters() {
                 }
             });
         });
-    });
-}
-
-// ===== Accessibility: label icon-only links =====
-// Project cards expose an icon-only "open" link. Give each a discernible
-// name derived from the card's title so screen readers announce the target.
-function initA11yLabels() {
-    document.querySelectorAll('.project-link').forEach(link => {
-        if (link.getAttribute('aria-label')) return;
-        const card = link.closest('.project-card');
-        const title = card && card.querySelector('h3');
-        link.setAttribute(
-            'aria-label',
-            title ? `Open case study: ${title.textContent.trim()}` : 'Open project case study'
-        );
     });
 }
 
@@ -487,21 +485,6 @@ if ('IntersectionObserver' in window) {
         lazyLoadObserver.observe(el);
     });
 }
-
-// ===== Mobile Menu Toggle Animation =====
-navToggle.addEventListener('click', function() {
-    const bars = this.querySelectorAll('.bar');
-
-    if (this.classList.contains('active')) {
-        bars[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
-        bars[1].style.opacity = '0';
-        bars[2].style.transform = 'rotate(-45deg) translate(7px, -7px)';
-    } else {
-        bars[0].style.transform = 'none';
-        bars[1].style.opacity = '1';
-        bars[2].style.transform = 'none';
-    }
-});
 
 // ===== Console Greeting =====
 console.log(`

@@ -1,6 +1,18 @@
 ﻿// Translations for English, Spanish, and Portuguese
 const translations = {
     en: {
+        'projects.viewAll': 'See all 35 projects',
+        'projects.all.title': 'All Projects',
+        'projects.all.subtitle': 'Every case study in one place. Pick a field to filter.',
+        'project5.dataProc': 'Data Processing',
+        'project5.viz': 'Visualization Components',
+        'project5.viz1': 'Interactive heat maps by postal sector',
+        'project5.viz2': 'Sales performance by representative',
+        'project5.viz3': 'Product category breakdown',
+        'project5.viz4': 'Trend analysis and forecasting',
+        'project4.remote': 'Remote Sensing Analysis',
+        'project3.geoAnalysis': 'Geospatial Layer Integration',
+        'project3.costModel': 'Cost and Risk Modeling',
         // Navigation
         'nav.home': 'Home',
         'nav.about': 'About',
@@ -738,6 +750,18 @@ const translations = {
     },
 
     es: {
+        'projects.viewAll': 'Ver los 35 proyectos',
+        'projects.all.title': 'Todos los Proyectos',
+        'projects.all.subtitle': 'Todos los casos en un solo lugar. Elija un área para filtrar.',
+        'project5.dataProc': 'Procesamiento de Datos',
+        'project5.viz': 'Componentes de Visualización',
+        'project5.viz1': 'Mapas de calor interactivos por sector postal',
+        'project5.viz2': 'Desempeño de ventas por representante',
+        'project5.viz3': 'Desglose por categoría de producto',
+        'project5.viz4': 'Análisis de tendencias y pronóstico',
+        'project4.remote': 'Análisis de Teledetección',
+        'project3.geoAnalysis': 'Integración de Capas Geoespaciales',
+        'project3.costModel': 'Modelado de Costos y Riesgos',
         // Navigation
         'nav.home': 'Inicio',
         'nav.about': 'Sobre Mí',
@@ -1475,6 +1499,18 @@ const translations = {
     },
 
     pt: {
+        'projects.viewAll': 'Ver os 35 projetos',
+        'projects.all.title': 'Todos os Projetos',
+        'projects.all.subtitle': 'Todos os casos num lugar só. Escolha uma área para filtrar.',
+        'project5.dataProc': 'Processamento de Dados',
+        'project5.viz': 'Componentes de Visualização',
+        'project5.viz1': 'Mapas de calor interativos por setor postal',
+        'project5.viz2': 'Desempenho de vendas por representante',
+        'project5.viz3': 'Detalhamento por categoria de produto',
+        'project5.viz4': 'Análise de tendências e previsão',
+        'project4.remote': 'Análise de Sensoriamento Remoto',
+        'project3.geoAnalysis': 'Integração de Camadas Geoespaciais',
+        'project3.costModel': 'Modelagem de Custos e Riscos',
         // Navigation
         'nav.home': 'Início',
         'nav.about': 'Sobre Mim',
@@ -1620,8 +1656,8 @@ const translations = {
         'project1.benefit': 'Acesso público e gratuito a 13 anos do valor da produção agropecuária do Paraná, nos 399 municípios.',
 
         // Project 2
-        'project2.title': 'DSMarket - Projeto de Conclusão de Mestrado',
-        'project2.desc': 'Meu projeto final de mestrado: um pipeline completo de ciência de dados para uma rede de supermercados, do clustering de clientes e produtos à previsão de demanda e deploy do modelo.',
+        'project2.title': 'DSMarket - Projeto Final do Master',
+        'project2.desc': 'Meu projeto final do Master: um pipeline completo de ciência de dados para uma rede de supermercados, do clustering de clientes e produtos à previsão de demanda e deploy do modelo.',
         'project2.stage1': 'Análise Exploratória de Dados (EDA)',
         'project2.stage2': 'Clustering de Clientes/Produtos',
         'project2.stage3': 'Previsão de Séries Temporais',

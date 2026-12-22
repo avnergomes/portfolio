@@ -197,19 +197,16 @@
     }
     </script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,300;9..144,400;9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Cinematic hero background (preload for LCP) -->
-    <link rel="preload" href="assets/images/hero-geo.jpg" as="image" fetchpriority="high" />
+    <link rel="preload" href="assets/images/hero-geo-mobile.webp" as="image" type="image/webp" fetchpriority="high" media="(max-width: 768px)">
+    <link rel="preload" href="assets/images/hero-geo-1600.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 769px)">
     <!-- Custom CSS -->
-    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/icons.css">
     <!-- Cinematic motion layer (see CINEMATIC.md) -->
     <link rel="stylesheet" href="css/cinematic.css">
     <!-- Google Analytics 4 (descomente e substitua GA_MEASUREMENT_ID para ativar)
@@ -225,54 +222,29 @@
 <body>
     <a href="#home" class="sr-only" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;" onfocus="this.style.cssText='position:fixed;top:8px;left:8px;width:auto;height:auto;padding:8px 16px;margin:0;overflow:visible;clip:auto;white-space:normal;z-index:9999;background:#0f766e;color:#fff;border-radius:6px;font-size:0.875rem;font-weight:600;'">Skip to content</a>
     <!-- Navigation -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Primary">
         <div class="nav-container">
             <a href="#home" class="nav-logo">
-                <picture>
-                    <source srcset="assets/logo1.webp" type="image/webp" />
-                    <img src="assets/logo1.png" alt="Avner Gomes logo" class="logo-img" width="40" height="40" />
-                </picture>
+                <img src="assets/logo1-96.webp" alt="Avner Gomes" class="logo-img" width="40" height="40">
             </a>
-
+            <div class="language-selector" role="group" aria-label="Language">
+                <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="es">ES</button>
+                <button type="button" class="lang-btn" data-lang="pt">PT</button>
+            </div>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
             <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link" data-i18n="nav.home">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#articles" class="nav-link" data-i18n="nav.articles">Articles</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#clients" class="nav-link" data-i18n="nav.clients">Clients</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
-                </li>
+                <li class="nav-item"><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li class="nav-item"><a href="#articles" class="nav-link" data-i18n="nav.articles">Articles</a></li>
+                <li class="nav-item"><a href="#clients" class="nav-link" data-i18n="nav.clients">Clients</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
             </ul>
-
-            <!-- Language Selector -->
-            <div class="language-selector">
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="es">ES</button>
-                <button class="lang-btn" data-lang="pt">PT</button>
-            </div>
-
-            <div class="nav-toggle" id="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
         </div>
     </nav>
 
@@ -463,9 +435,7 @@
     <section class="services section" id="services">
         <div class="container">
             <h2 class="section-title" data-i18n="services.title">Services</h2>
-            <p class="section-subtitle" data-i18n="services.subtitle">
-                Geospatial data pipelines, MRV for carbon and biodiversity, BI dashboards and digital marketing analytics. Decision-grade deliverables with full methodology traceability.
-            </p>
+            <p class="section-subtitle" data-i18n="services.subtitle">Every project starts with a question. Here's where I usually come in.</p>
 
             <div class="services-grid">
                 <!-- Strategic Services (Entry-level consulting) -->
@@ -474,9 +444,7 @@
                         <i class="fas fa-project-diagram"></i>
                     </div>
                     <h3 data-i18n="services.strategy.title">Data & AI Strategy</h3>
-                    <p data-i18n="services.strategy.desc">
-                        Feasibility assessment, solution architecture, data requirements, and phased delivery roadmap. From messy data + constraints to decision-grade plan.
-                    </p>
+                    <p data-i18n="services.strategy.desc">Not sure if AI fits your problem? I start there — assessing what you have, what you need, and mapping a realistic path from messy data to a working solution.</p>
                     <ul class="service-features">
                         <li data-i18n="services.strategy.f1">AI/Data Readiness Assessment</li>
                         <li data-i18n="services.strategy.f2">Solution Architecture (Cloud/On-prem)</li>
@@ -490,9 +458,7 @@
                         <i class="fas fa-file-alt"></i>
                     </div>
                     <h3 data-i18n="services.reports.title">Technical Assessments & Reports</h3>
-                    <p data-i18n="services.reports.desc">
-                        Decision-grade technical reports, executive summaries, and methodology documentation. Full traceability with assumptions and limitations stated.
-                    </p>
+                    <p data-i18n="services.reports.desc">When the deliverable is a document — not a dashboard — I write technical reports that hold up to scrutiny, with clear methodology and no hand-waving.</p>
                     <ul class="service-features">
                         <li data-i18n="services.reports.f1">Executive Brief (1-2 pages)</li>
                         <li data-i18n="services.reports.f2">Full Technical Report</li>
@@ -506,9 +472,7 @@
                         <i class="fas fa-headset"></i>
                     </div>
                     <h3 data-i18n="services.advisory.title">Technical Advisory (Retainer)</h3>
-                    <p data-i18n="services.advisory.desc">
-                        Ongoing support for methodology review, analysis validation, and technical decision-making. Senior review + decision support on demand.
-                    </p>
+                    <p data-i18n="services.advisory.desc">Sometimes you don't need a project — you need someone to check your team's work, challenge assumptions, and help frame the story for stakeholders.</p>
                     <ul class="service-features">
                         <li data-i18n="services.advisory.f1">Analysis & Model Review</li>
                         <li data-i18n="services.advisory.f2">Experiment Design Validation</li>
@@ -523,10 +487,7 @@
                         <i class="fas fa-map-marked-alt"></i>
                     </div>
                     <h3 data-i18n="services.geo.title">Geo Data Science</h3>
-                    <p data-i18n="services.geo.desc">
-                        Advanced geospatial analysis, satellite imagery processing, terrain modeling,
-                        and location-based insights for strategic decision-making.
-                    </p>
+                    <p data-i18n="services.geo.desc">Turning satellite imagery, terrain data, and coordinates into maps and spatial insights that actually inform decisions — not just look good on a wall.</p>
                     <ul class="service-features">
                         <li data-i18n="services.geo.f1">Remote Sensing Analysis</li>
                         <li data-i18n="services.geo.f2">WebGIS Development</li>
@@ -540,10 +501,7 @@
                         <i class="fas fa-tree"></i>
                     </div>
                     <h3 data-i18n="services.forest.title">Forest Resources</h3>
-                    <p data-i18n="services.forest.desc">
-                        Expert consulting in forest inventory, management planning, FSC certification,
-                        and sustainable forestry practices.
-                    </p>
+                    <p data-i18n="services.forest.desc">From inventory design to management plans and FSC audits — I help landowners and companies understand what they have and what to do with it.</p>
                     <ul class="service-features">
                         <li data-i18n="services.forest.f1">Forest Inventory</li>
                         <li data-i18n="services.forest.f2">Management Planning</li>
@@ -557,10 +515,7 @@
                         <i class="fas fa-leaf"></i>
                     </div>
                     <h3 data-i18n="services.carbon.title">Carbon Credits</h3>
-                    <p data-i18n="services.carbon.desc">
-                        Feasibility studies for forest restoration and carbon credit generation projects,
-                        including deforestation monitoring and sequestration estimation.
-                    </p>
+                    <p data-i18n="services.carbon.desc">Is the restoration project worth it? I run the numbers — deforestation baselines, sequestration potential, and cost-benefit — so you know before you plant.</p>
                     <ul class="service-features">
                         <li data-i18n="services.carbon.f1">Carbon Sequestration Estimation</li>
                         <li data-i18n="services.carbon.f2">Deforestation Analysis</li>
@@ -574,10 +529,7 @@
                         <i class="fas fa-chart-line"></i>
                     </div>
                     <h3 data-i18n="services.marketing.title">Digital Marketing Analytics</h3>
-                    <p data-i18n="services.marketing.desc">
-                        Multi-channel advertising analytics, CRM data analysis, and performance
-                        optimization across Google, Meta, and TikTok platforms.
-                    </p>
+                    <p data-i18n="services.marketing.desc">You're spending on Google, Meta, and TikTok — but what's actually working? I connect ad data, CRM, and sales to show you where the ROI is.</p>
                     <ul class="service-features">
                         <li data-i18n="services.marketing.f1">Multi-Platform Ad Analysis</li>
                         <li data-i18n="services.marketing.f2">ROI & ROAS Optimization</li>
@@ -591,10 +543,7 @@
                         <i class="fas fa-tachometer-alt"></i>
                     </div>
                     <h3 data-i18n="services.bi.title">Business Intelligence</h3>
-                    <p data-i18n="services.bi.desc">
-                        Custom dashboard development, data pipeline creation, and automated reporting
-                        solutions using Power BI, Tableau, and Looker Studio.
-                    </p>
+                    <p data-i18n="services.bi.desc">If your team is still copying numbers into spreadsheets, let's fix that. I build dashboards and pipelines that keep your data fresh and your reports automatic.</p>
                     <ul class="service-features">
                         <li data-i18n="services.bi.f1">Interactive Dashboard Development</li>
                         <li data-i18n="services.bi.f2">ETL Pipeline Design</li>
@@ -608,10 +557,7 @@
                         <i class="fas fa-route"></i>
                     </div>
                     <h3 data-i18n="services.routing.title">Route Optimization</h3>
-                    <p data-i18n="services.routing.desc">
-                        Distance and duration matrix development, route planning optimization,
-                        and logistics analysis for efficient operations.
-                    </p>
+                    <p data-i18n="services.routing.desc">When your fleet burns money on bad routes, the fix is in the data. I build distance matrices and optimize multi-stop planning to cut costs.</p>
                     <ul class="service-features">
                         <li data-i18n="services.routing.f1">Distance & Duration Matrices</li>
                         <li data-i18n="services.routing.f2">Multi-stop Route Planning</li>
@@ -634,1307 +580,84 @@
             <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
             <p class="section-subtitle" data-i18n="projects.subtitle">Real problems, real data, real deliverables: 945,319 ha assessed for carbon potential in four countries, 27,817 ha verified for the EUDR, 27,338 London buildings measured from LiDAR.</p>
 
-            <!-- Project Filters -->
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all" data-i18n="projects.filter.all">All</button>
-                <button class="filter-btn" data-filter="geo" data-i18n="projects.filter.geo">Geospatial</button>
-                <button class="filter-btn" data-filter="bi" data-i18n="projects.filter.bi">Business Intelligence</button>
-                <button class="filter-btn" data-filter="marketing" data-i18n="projects.filter.marketing">Marketing</button>
-                <button class="filter-btn" data-filter="forest" data-i18n="projects.filter.forest">Forest/Carbon</button>
-            </div>
-
-            <!-- Projects Grid -->
-            <div class="projects-grid">
-
-                <!-- Project: DataGeo Parana - Ecossistema Completo -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #059669, #10b981);">
-                            <i class="fas fa-globe-americas"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/datageo-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+            <div class="projects-grid projects-grid-featured">
+                <!-- FEATURED:START -->
+                <article class="project-card" data-category="bi geo" data-slug="datageo-parana">
+                    <div class="project-image"><img src="assets/cards/datageo-parana.webp" alt="Screenshot of DataGeo Paraná" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectDatageo.title">DataGeo Paraná</h3>
+                        <h3><a href="projects/datageo-parana.html" class="card-link" data-i18n="projectDatageo.title">DataGeo Paraná - Public Data Ecosystem</a></h3>
                         <p data-i18n="projectDatageo.desc">Ten free interactive dashboards on Paraná public data from 8 official sources, covering 399 municipalities. Created by me and being adopted by IDR-Paraná as an official platform. 50,000+ views.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>Vite</span>
-                            <span>D3.js</span>
-                            <span>Recharts</span>
-                            <span>Leaflet</span>
-                            <span>Python</span>
-                            <span>Google Apps Script</span>
-                            <span>GitHub Actions</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectDatageo.stage1">Data architecture and automated ETL pipelines</li>
-                                <li data-i18n="projectDatageo.stage2">Development of 10 React dashboards with D3.js/Recharts</li>
-                                <li data-i18n="projectDatageo.stage3">Custom analytics system (Google Apps Script + Sheets)</li>
-                                <li data-i18n="projectDatageo.stage4">Complete SEO and architecture documentation</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectDatageo.benefit">Free public ecosystem of Paraná open data with 50k+ views.</p>
-                        </div>
+                        <div class="project-tech"><span>React</span><span>Vite</span><span>D3.js</span><span>Recharts</span><span>Leaflet</span></div>
                     </div>
-                </div>
-
-                <!-- CS2026:START -->
-                <!-- Project 2026: EUDR Deforestation Verification Pilot -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #14532d 0%, #15803d 100%);">
-                            <i class="fas fa-tree"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/eudr-deforestation-verification.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo forest" data-slug="eudr-deforestation-verification">
+                    <div class="project-image"><img src="assets/cards/eudr-deforestation-verification.webp" alt="Bars: 1,405.6 ha of global tree-cover loss against 25.34 ha of confirmed native vegetation removal" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="cs.eudr-deforestation-verification.category">Geospatial / EUDR Compliance</span>
-                        <h3 data-i18n="cs.eudr-deforestation-verification.title">EUDR Deforestation Verification Pilot</h3>
+                        <h3><a href="projects/eudr-deforestation-verification.html" class="card-link" data-i18n="cs.eudr-deforestation-verification.title">EUDR Deforestation Verification Pilot</a></h3>
                         <p data-i18n="cs.eudr-deforestation-verification.card_desc">Plot-level EUDR verification for a Belgian timber importer across Peru, Bolivia and Brazil: 27,817 ha checked against PRODES/DETER, JRC TMF and Hansen, with plantation harvest separated from deforestation.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>PRODES/DETER</span>
-                            <span>JRC TMF</span>
-                            <span>Hansen GFC</span>
-                            <span>MapBiomas</span>
-                            <span>Sentinel-2</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.eudr-deforestation-verification.method1">Validate geometries and CRS (WGS 84 and SIRGAS 2000), match each plot to its CAR receipt and remove duplicated features before any area is counted.</li>
-                                <li data-i18n="cs.eudr-deforestation-verification.method2">Brazil: PRODES clear-cut and DETER deforestation from the TerraBrasilis WFS decide the verdict, with coverage proven against the biome mask; DETER degradation, Hansen and TMF stay as context.</li>
-                                <li data-i18n="cs.eudr-deforestation-verification.method3">Peru and Bolivia: JRC TMF v1_2025 (deforestation and degradation year) and Hansen GFC v1.13 read by window from public buckets, cut-off after 2020, summarised on a 1 ha grid anchored to the CRS origin.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.eudr-deforestation-verification.card_benefit">On one estate the official record cut 1,405.6 ha of raw global loss to 25.34 ha of real native vegetation removal.</p>
-                        </div>
+                        <div class="project-tech"><span>Python</span><span>PRODES/DETER</span><span>JRC TMF</span><span>Hansen GFC</span><span>MapBiomas</span></div>
                     </div>
-                </div>
-
-                <!-- Project 2026: DataGeo Paraná - Comando: Situation Room for 399 Municipalities -->
-                <div class="project-card" data-category="geo bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #0f172a 0%, #0e7490 100%);">
-                            <i class="fas fa-satellite-dish"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/datageo-comando.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo bi" data-slug="datageo-comando">
+                    <div class="project-image"><img src="assets/cards/datageo-comando.webp" alt="Map of the 399 municipalities of Paraná" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="cs.datageo-comando.category">Web GIS / Data Platform</span>
-                        <h3 data-i18n="cs.datageo-comando.title">DataGeo Paraná - Comando: Situation Room for 399 Municipalities</h3>
+                        <h3><a href="projects/datageo-comando.html" class="card-link" data-i18n="cs.datageo-comando.title">DataGeo Paraná - Comando: Situation Room for 399 Municipalities</a></h3>
                         <p data-i18n="cs.datageo-comando.card_desc">Situation-room map of Paraná: 88 data layers, near-real-time monitoring and a fact sheet for each of the 399 municipalities, used by 23 regional offices to plan 2027.</p>
-                        <div class="project-tech">
-                            <span>MapLibre GL</span>
-                            <span>Supabase</span>
-                            <span>Python</span>
-                            <span>pg_cron</span>
-                            <span>GitHub Actions</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.datageo-comando.method1">Collect public sources with scheduled ETL functions and Python builders, and store them in Postgres with row-level security.</li>
-                                <li data-i18n="cs.datageo-comando.method2">Normalise municipality keys and test every point against its declared municipality before it reaches the map.</li>
-                                <li data-i18n="cs.datageo-comando.method3">Move the map engine from CesiumJS to MapLibre GL JS.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.datageo-comando.card_benefit">Dozens of public portals on one screen, with personal data protected by design.</p>
-                        </div>
+                        <div class="project-tech"><span>MapLibre GL</span><span>Supabase</span><span>Python</span><span>pg_cron</span><span>GitHub Actions</span></div>
                     </div>
-                </div>
-
-                <!-- Project 2026: Land, Carbon and Population Assessment in Four Countries -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #14532d 0%, #65a30d 100%);">
-                            <i class="fas fa-seedling"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/carbon-land-assessment.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo forest" data-slug="carbon-land-assessment">
+                    <div class="project-image"><img src="assets/cards/carbon-land-assessment.webp" alt="Hectares in each of the seven assessed areas, from Niassa (335,385) to Kampong Thom (35,108)" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="cs.carbon-land-assessment.category">Carbon Credits / Restoration</span>
-                        <h3 data-i18n="cs.carbon-land-assessment.title">Land, Carbon and Population Assessment in Four Countries</h3>
+                        <h3><a href="projects/carbon-land-assessment.html" class="card-link" data-i18n="cs.carbon-land-assessment.title">Land, Carbon and Population Assessment in Four Countries</a></h3>
                         <p data-i18n="cs.carbon-land-assessment.card_desc">945,319 ha in Cambodia, Colombia, Laos and Mozambique assessed for aDryada: land cover, current and potential carbon stock, and resident population for seven restoration sites.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>QGIS</span>
-                            <span>Land cover</span>
-                            <span>Carbon</span>
-                            <span>Building footprints</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.carbon-land-assessment.method1">Measure land cover by class inside each boundary, using the best source for the country.</li>
-                                <li data-i18n="cs.carbon-land-assessment.method2">Estimate current and potential carbon stock from area by class and literature values.</li>
-                                <li data-i18n="cs.carbon-land-assessment.method3">Count buildings by size and estimate resident population from household size.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.carbon-land-assessment.card_benefit">Seven candidate sites compared on the same basis before any fieldwork.</p>
-                        </div>
+                        <div class="project-tech"><span>Python</span><span>QGIS</span><span>Land cover</span><span>Carbon</span><span>Building footprints</span></div>
                     </div>
-                </div>
-
-                <!-- Project 2026: Property Value Along a US Light Rail Corridor -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1e1b4b 0%, #4338ca 100%);">
-                            <i class="fas fa-train-subway"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/transit-corridor-parcels.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo" data-slug="transit-corridor-parcels">
+                    <div class="project-image"><img src="assets/cards/transit-corridor-parcels.webp" alt="36% of the parcels hold 62% of the taxable value within a quarter mile of the line" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="cs.transit-corridor-parcels.category">Geospatial / Infrastructure</span>
-                        <h3 data-i18n="cs.transit-corridor-parcels.title">Property Value Along a US Light Rail Corridor</h3>
+                        <h3><a href="projects/transit-corridor-parcels.html" class="card-link" data-i18n="cs.transit-corridor-parcels.title">Property Value Along a US Light Rail Corridor</a></h3>
                         <p data-i18n="cs.transit-corridor-parcels.card_desc">12,352 parcels and US$57.7 billion in taxable value within half a mile of a proposed US light rail line, with a 99.8% match rate and 20 of 20 automated checks passed.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>GeoPandas</span>
-                            <span>Parcels</span>
-                            <span>QGIS</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.transit-corridor-parcels.method1">Assemble the route from four segments by ID and buffer it in the native survey-foot projection.</li>
-                                <li data-i18n="cs.transit-corridor-parcels.method2">Rebuild the 10-digit parcel key and join 626,409 unique records to the polygons.</li>
-                                <li data-i18n="cs.transit-corridor-parcels.method3">Tag each parcel with the station areas it falls in, at half-mile radius around nine stations.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.transit-corridor-parcels.card_benefit">A funding study built on a parcel base that can be audited row by row.</p>
-                        </div>
+                        <div class="project-tech"><span>Python</span><span>GeoPandas</span><span>Parcels</span><span>QGIS</span></div>
                     </div>
-                </div>
-
-                <!-- Project 2026: Impervious Surface Along Six Virginia Highway Corridors -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1c1917 0%, #b45309 100%);">
-                            <i class="fas fa-road"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/corridor-impervious-surface.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="cs.corridor-impervious-surface.category">Remote Sensing / Infrastructure</span>
-                        <h3 data-i18n="cs.corridor-impervious-surface.title">Impervious Surface Along Six Virginia Highway Corridors</h3>
-                        <p data-i18n="cs.corridor-impervious-surface.card_desc">One Python pipeline measuring impervious surface change along six Virginia highway corridors from 2011 to 2023, delivered with a runbook so the client can rerun it.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>rasterio</span>
-                            <span>GeoPandas</span>
-                            <span>NLCD</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.corridor-impervious-surface.method1">Download the annual NLCD impervious surface rasters and filter each corridor by route and milepost.</li>
-                                <li data-i18n="cs.corridor-impervious-surface.method2">Build the corridor buffers and compute zonal statistics for each year.</li>
-                                <li data-i18n="cs.corridor-impervious-surface.method3">Write the map book, the spreadsheet and the HTML report from the same results.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.corridor-impervious-surface.card_benefit">Six studies from one codebase, with updates that do not depend on the author.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2026: Rural Environmental Registry (CAR) Retification, 4,537 ha -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);">
-                            <i class="fas fa-file-signature"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/car-retification-atlantic-forest.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="cs.car-retification-atlantic-forest.category">Geospatial / Environmental Compliance</span>
-                        <h3 data-i18n="cs.car-retification-atlantic-forest.title">Rural Environmental Registry (CAR) Retification, 4,537 ha</h3>
-                        <p data-i18n="cs.car-retification-atlantic-forest.card_desc">CAR retification of a 4,537 ha Atlantic Forest property on the Paraná coast, reconciled with SIGEF, ADA and ITR: 68 overlapping CARs found and the 2008 legal cut-off proven per polygon from Landsat archives.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>PyQGIS</span>
-                            <span>SIGEF</span>
-                            <span>CAR/SICAR</span>
-                            <span>MapBiomas</span>
-                            <span>Landsat</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.car-retification-atlantic-forest.method1">Reconcile the certified SIGEF perimeter with the declared CAR geometry and lock the reference area.</li>
-                                <li data-i18n="cs.car-retification-atlantic-forest.method2">Rebuild APP from the FBDS hydrography and compare it with the declared layer; map native vegetation, land use and slope (MapBiomas, Dynamic World, Copernicus DEM).</li>
-                                <li data-i18n="cs.car-retification-atlantic-forest.method3">Pull every overlapping CAR from SICAR and document the overlaps for an official cancellation request.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.car-retification-atlantic-forest.card_benefit">A defensible registry: perimeter within 0.76 m of SIGEF and 97.4 ha of consolidated use proven without a field visit.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2026: Drone Survey and Environmental Assessment of a 4,132 ha Farm -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #3f6212 0%, #65a30d 100%);">
-                            <i class="fas fa-helicopter"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/drone-farm-environmental-assessment.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="cs.drone-farm-environmental-assessment.category">Geospatial / Drone Survey</span>
-                        <h3 data-i18n="cs.drone-farm-environmental-assessment.title">Drone Survey and Environmental Assessment of a 4,132 ha Farm</h3>
-                        <p data-i18n="cs.drone-farm-environmental-assessment.card_desc">18,780 drone photos over a 4,132 ha estate in Campos Gerais, Paraná, turned into orthomosaics, an 11-class land-use map, Forest Code APP and legal reserve regularity, and an erosion inventory.</p>
-                        <div class="project-tech">
-                            <span>Drone</span>
-                            <span>Photogrammetry</span>
-                            <span>QGIS</span>
-                            <span>PyQGIS</span>
-                            <span>KML</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.drone-farm-environmental-assessment.method1">Flight planning over the property boundary and 14 days of drone flights (18,780 photos).</li>
-                                <li data-i18n="cs.drone-farm-environmental-assessment.method2">Photogrammetric processing into orthomosaics and an elevation model, with slope and contours.</li>
-                                <li data-i18n="cs.drone-farm-environmental-assessment.method3">Land-use mapping in 11 classes: agriculture 40.8%, native vegetation 36.4%, planted forest 13.7%, pasture 7.8%, plus roads, buildings, ponds and fallow.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.drone-farm-environmental-assessment.card_benefit">Regularity confirmed and 19.8 ha of active erosion located, ranked by land use for soil conservation work.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2026: 25 Years of Landsat for All 399 Municipalities of Paraná -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);">
-                            <i class="fas fa-satellite"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/landsat-timelapse-parana.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo" data-slug="landsat-timelapse-parana">
+                    <div class="project-image"><img src="assets/cards/landsat-timelapse-parana.webp" alt="Landsat view of Ortigueira, Paraná" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="cs.landsat-timelapse-parana.category">Remote Sensing / Data Visualization</span>
-                        <h3 data-i18n="cs.landsat-timelapse-parana.title">25 Years of Landsat for All 399 Municipalities of Paraná</h3>
+                        <h3><a href="projects/landsat-timelapse-parana.html" class="card-link" data-i18n="cs.landsat-timelapse-parana.title">25 Years of Landsat for All 399 Municipalities of Paraná</a></h3>
                         <p data-i18n="cs.landsat-timelapse-parana.card_desc">A 1080x1920 Landsat timelapse (2000-2025) for each of Paraná&#x27;s 399 municipalities, with sensor gaps, stripes and flicker handled by explicit rules, plus a ranking of visible landscape change.</p>
-                        <div class="project-tech">
-                            <span>Google Earth Engine</span>
-                            <span>Landsat</span>
-                            <span>Python</span>
-                            <span>NumPy</span>
-                            <span>ffmpeg</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.landsat-timelapse-parana.method1">IBGE municipal mesh to a 9:16 bounding box per municipality with a 10% margin (EPSG:3857).</li>
-                                <li data-i18n="cs.landsat-timelapse-parana.method2">Dry-season (15 April to 15 October) median of Landsat Collection 2 Level 2 scenes under 50% cloud, masked with QA_PIXEL and QA_RADSAT.</li>
-                                <li data-i18n="cs.landsat-timelapse-parana.method3">Sensor schedule: Landsat 5 until 2011, Landsat 7 only until 2002, Landsat 8 and 9 from 2013; 2012 interpolated from 2011 and 2013.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.landsat-timelapse-parana.card_benefit">399 of 399 videos validated and every municipality ranked by how much its landscape changed in 25 years.</p>
-                        </div>
+                        <div class="project-tech"><span>Google Earth Engine</span><span>Landsat</span><span>Python</span><span>NumPy</span><span>ffmpeg</span></div>
                     </div>
-                </div>
-
-                <!-- Project 2026: Serra do Mar Mountaineering Atlas -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%);">
-                            <i class="fas fa-mountain"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/serra-do-mar-atlas.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="cs.serra-do-mar-atlas.category">Web GIS / Interactive Mapping</span>
-                        <h3 data-i18n="cs.serra-do-mar-atlas.title">Serra do Mar Mountaineering Atlas</h3>
-                        <p data-i18n="cs.serra-do-mar-atlas.card_desc">Single-file web GIS of Paraná&#x27;s Serra do Mar: 273 summits, 127 trails, 440 climbing routes and 35 protected areas with legal visiting rules, Leaflet 2D by default and Cesium 3D terrain on demand.</p>
-                        <div class="project-tech">
-                            <span>Leaflet</span>
-                            <span>CesiumJS</span>
-                            <span>OpenStreetMap</span>
-                            <span>Python</span>
-                            <span>GitHub Pages</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="cs.serra-do-mar-atlas.method1">Summits, trails, points of interest, parks and cliffs fetched from OpenStreetMap (Overpass) and enriched with Wikidata.</li>
-                                <li data-i18n="cs.serra-do-mar-atlas.method2">Trail elevation profiles from SRTM 30 m via OpenTopoData.</li>
-                                <li data-i18n="cs.serra-do-mar-atlas.method3">Climbing routes compiled from a community spreadsheet: 322 routes and 118 boulders on 11 mountains.</li>
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="cs.serra-do-mar-atlas.card_benefit">A free public atlas that opens on any phone, with no API key, no server and every source attributed.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- CS2026:END -->
-
-                <!-- Project 1: VBP Dashboard -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #2d5a27 0%, #4a7c43 100%);">
-                            <i class="fas fa-chart-area"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/vbp-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="project1.title">Gross Production Value Dashboard - Parana</h3>
-                        <p data-i18n="project1.desc">
-                            DataGeo Paraná dashboard of Paraná's Gross Production Value by municipality,
-                            productive chain and year, built on SEAB/DERAL open data (2012-2024).
-                        </p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>D3.js</span>
-                            <span>Python ETL</span>
-                            <span>DataGeo Paraná</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project1.stage1">Python ETL over yearly SEAB/DERAL releases</li>
-                                <li data-i18n="project1.stage2">Name normalisation and consolidation</li>
-                                <li data-i18n="project1.stage3">React dashboard with rankings, maps and time series</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project1.benefit">
-                                Free public access to 13 years of Paraná's agricultural production value,
-                                as part of the DataGeo Paraná ecosystem.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: DSMarket Capstone -->
-                <div class="project-card" data-category="bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/dsmarket.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.ds">Data Science</span>
-                        <h3 data-i18n="project2.title">DSMarket - Master's Capstone Project</h3>
-                        <p data-i18n="project2.desc">
-                            End-to-end data science pipeline for supermarket re-supply strategy optimization
-                            using clustering and time series forecasting.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>LSTM</span>
-                            <span>Random Forest</span>
-                            <span>Clustering</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project2.stage1">Exploratory Data Analysis (EDA)</li>
-                                <li data-i18n="project2.stage2">Customer/Product Clustering</li>
-                                <li data-i18n="project2.stage3">Time Series Forecasting</li>
-                                <li data-i18n="project2.stage4">Model Deployment</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project2.benefit">
-                                Helped design a pilot re-supply strategy for supermarkets with a full
-                                end-to-end pipeline from raw data to actionable insights.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Forest Development Plan -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #22543d 0%, #38a169 100%);">
-                            <i class="fas fa-map"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/forest-development.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project3.title">Forest Development Plan</h3>
-                        <p data-i18n="project3.desc">
-                            Multi-layer geospatial analysis to identify optimal areas for forest plantation
-                            implementation considering costs and market access.
-                        </p>
-                        <div class="project-tech">
-                            <span>QGIS</span>
-                            <span>Spatial Analysis</span>
-                            <span>Risk Assessment</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project3.stage1">Intersection of georeferenced layers</li>
-                                <li data-i18n="project3.stage2">Cost and risk modeling</li>
-                                <li data-i18n="project3.stage3">Transportation cost analysis</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project3.benefit">
-                                Identification of higher-risk areas based on implementation costs and
-                                price decline due to transportation costs.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: Carbon Credit Assessment -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #065f46 0%, #059669 100%);">
-                            <i class="fas fa-seedling"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/carbon-credit.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.carbon">Carbon Credits</span>
-                        <h3 data-i18n="project4.title">Carbon Credit Generation Assessment</h3>
-                        <p data-i18n="project4.desc">
-                            Feasibility study for forest restoration and carbon credit generation
-                            including deforestation monitoring and sequestration estimation.
-                        </p>
-                        <div class="project-tech">
-                            <span>Remote Sensing</span>
-                            <span>GEE</span>
-                            <span>Watershed Modeling</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project4.stage1">Area identification and data collection</li>
-                                <li data-i18n="project4.stage2">Temporal image acquisition</li>
-                                <li data-i18n="project4.stage3">Deforestation measurement</li>
-                                <li data-i18n="project4.stage4">Carbon sequestration estimation</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project4.benefit">
-                                Project feasibility verification based on storage capacity and
-                                costs of land purchase and seedling planting.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5: BI International -->
-                <div class="project-card" data-category="bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #44337a 0%, #805ad5 100%);">
-                            <i class="fas fa-globe-europe"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/bi-international.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="project5.title">International Sales BI Dashboard</h3>
-                        <p data-i18n="project5.desc">
-                            Power BI and Python (GeoPandas) sales BI dashboard for KOBE Interior Fabrics across the United Kingdom and Germany. 1,000+ postal areas mapped with daily refresh, adopted in weekly executive reviews by the international sales team.
-                        </p>
-                        <div class="project-tech">
-                            <span>Power BI</span>
-                            <span>Geospatial</span>
-                            <span>Sales Analytics</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project5.stage1">Data cleaning and transformation</li>
-                                <li data-i18n="project5.stage2">Custom dashboard based on client needs</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project5.benefit">
-                                Spatial distribution patterns by product, customer, region, and employee
-                                for data-driven decision making.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6: Market Share Analysis -->
-                <div class="project-card" data-category="bi marketing">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #742a2a 0%, #c53030 100%);">
-                            <i class="fas fa-chart-pie"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/market-share.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.marketing">Marketing Analytics</span>
-                        <h3 data-i18n="project6.title">Market Share Comparison & CRM Analytics</h3>
-                        <p data-i18n="project6.desc">
-                            Customer contact data visualization and market share comparison for
-                            apparel and accessories sector across US markets.
-                        </p>
-                        <div class="project-tech">
-                            <span>CRM Analytics</span>
-                            <span>Market Analysis</span>
-                            <span>Heatmaps</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project6.stage1">CRM data cleaning and visualization</li>
-                                <li data-i18n="project6.stage2">Market share comparison by CBSA</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project6.benefit">
-                                Support in decision-making for customer service team and marketing
-                                planning across different regions.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 7: WebGIS Consulting -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1a4731 0%, #276749 100%);">
-                            <i class="fas fa-satellite"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/webgis-consulting.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project7.title">WebGIS Platform Consulting</h3>
-                        <p data-i18n="project7.desc">
-                            Usability testing and improvement suggestions for a WebGIS platform
-                            for satellite imagery visualization and indicator generation.
-                        </p>
-                        <div class="project-tech">
-                            <span>WebGIS</span>
-                            <span>UX Testing</span>
-                            <span>Satellite Imagery</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project7.stage1">Customer perspective usability testing</li>
-                                <li data-i18n="project7.stage2">Improvement suggestions and new ideas</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project7.benefit">
-                                Platform development support with actionable suggestions and innovative ideas.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 8: Meta Ads + Ticket Sales Analytics -->
-                <div class="project-card" data-category="marketing bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #7b341e 0%, #dd6b20 100%);">
-                            <i class="fas fa-ad"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/ads-analytics.html" class="project-link" aria-label="View case study"><i class="fas fa-external-link-alt"></i></a>
-                            <a href="https://github.com/avnergomes/ads_analyzer" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.marketing">Marketing Analytics</span>
-                        <h3 data-i18n="project8.title">Meta Ads + Ticket Sales Analytics</h3>
-                        <p data-i18n="project8.desc">
-                            Streamlit dashboard that merges Meta Ads exports with live ticket sales from a public
-                            Google Sheet and normalizes revenue across currencies in real time.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Streamlit</span>
-                            <span>Pandas</span>
-                            <span>Plotly</span>
-                            <span>Google Sheets</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project8.stage1">Multi-CSV Meta export parser and Google Sheets connector</li>
-                                <li data-i18n="project8.stage2">Regex-based show and funnel stage classification</li>
-                                <li data-i18n="project8.stage3">Live FX conversion and snapshot-aware ticket metrics</li>
-                                <li data-i18n="project8.stage4">Funnel decay, pacing alerts, and per-show ROI</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project8.benefit">
-                                For the first time the team could see, per show, how Meta spend translated
-                                into tickets sold and USD revenue, with funnel decay and pacing alerts
-                                surfaced directly in the dashboard.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 9: Route Planning Matrix -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);">
-                            <i class="fas fa-route"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/route-planning.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project9.title">Distance & Duration Matrix for Route Planning</h3>
-                        <p data-i18n="project9.desc">1,671 customer addresses, 262,443 address pairs within 3 miles, and a road distance and driving time for every one of them, computed on a self-hosted OSRM server.</p>
-                        <div class="project-tech">
-                            <span>OSRM</span>
-                            <span>OpenStreetMap</span>
-                            <span>Python</span>
-                            <span>Docker</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project9.stage1">Data cleaning and validation</li>
-                                <li data-i18n="project9.stage2">Road routing with OSRM on OpenStreetMap</li>
-                                <li data-i18n="project9.stage3">Consistency checks on every pair</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project9.benefit">Real driving times on every pair, where the first version relied on a flat average speed that was off by more than 25% on about one pair in nine.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 10: 3D Land Development -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1a202c 0%, #4a5568 100%);">
-                            <i class="fas fa-mountain"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/land-development.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project10.title">Geospatial Processing & 3D Visualization</h3>
-                        <p data-i18n="project10.desc">
-                            LiDAR/DEM processing, terrain analysis, and 3D model generation (STL)
-                            for land development planning.
-                        </p>
-                        <div class="project-tech">
-                            <span>LiDAR</span>
-                            <span>DEM</span>
-                            <span>3D Modeling</span>
-                            <span>STL</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project10.stage1">LiDAR/DEM terrain analysis</li>
-                                <li data-i18n="project10.stage2">Infrastructure mapping</li>
-                                <li data-i18n="project10.stage3">Schematic and satellite maps</li>
-                                <li data-i18n="project10.stage4">3D terrain model generation</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project10.benefit">
-                                Clear maps and 3D model to guide planning and development decisions.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 11: Wine Bar Location Assessment WebGIS -->
-                <div class="project-card" data-category="geo bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #722f37 0%, #9b4d54 100%);">
-                            <i class="fas fa-wine-glass-alt"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/des-arts-webgis.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project11.title">Wine Bar Location Assessment WebGIS</h3>
-                        <p data-i18n="project11.desc">
-                            Interactive WebGIS platform for investment due diligence, combining spatial analysis,
-                            competitive intelligence, and tourism data for wine bar acquisition in Lucca, Italy.
-                        </p>
-                        <div class="project-tech">
-                            <span>Mapbox GL JS</span>
-                            <span>GeoJSON</span>
-                            <span>JavaScript</span>
-                            <span>Spatial Analysis</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project11.stage1">Tourism data collection and spatial framework</li>
-                                <li data-i18n="project11.stage2">Walking isochrones and catchment mapping</li>
-                                <li data-i18n="project11.stage3">Competitor positioning and footfall analysis</li>
-                                <li data-i18n="project11.stage4">Interactive WebGIS dashboard development</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project11.benefit">
-                                Data-driven investment due diligence with location intelligence, competitive
-                                landscape analysis, and demand modeling for business acquisition decisions.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 12: Água Segura Water Management WebGIS -->
-                <div class="project-card" data-category="geo bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1e6091 0%, #48a9c5 100%);">
-                            <i class="fas fa-water"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/agua-segura.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="project12.title">Água Segura - Water Management WebGIS</h3>
-                        <p data-i18n="project12.desc">
-                            WebGIS and data panel for the Água Segura program (IDR-Paraná and SANEPAR),
-                            supporting soil and water management in microbasins that supply public water systems.
-                        </p>
-                        <div class="project-tech">
-                            <span>WebGIS</span>
-                            <span>Leaflet</span>
-                            <span>CesiumJS</span>
-                            <span>React</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project12.stage1">Interactive map with thematic layers (Leaflet, CesiumJS 3D)</li>
-                                <li data-i18n="project12.stage2">Regional selection and filtering by ottobasin</li>
-                                <li data-i18n="project12.stage3">Data panel built with React and D3.js</li>
-                                <li data-i18n="project12.stage4">Program documentation, meeting minutes and training calendar</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project12.benefit">
-                                One public surface for the program's maps, data and planning materials:
-                                44 water sources, 98 ottobasins and 22 regional offices.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 13: Land Prices Dashboard (Preços de Terras) -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #7c5e3c 0%, #a67c52 100%);">
-                            <i class="fas fa-map-marked-alt"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/precos-de-terras.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                            <a href="https://github.com/datageoparana/precos-de-terras" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="project13.title">Land Prices Dashboard - Paraná</h3>
-                        <p data-i18n="project13.desc">
-                            Interactive dashboard for historical land price analysis in Paraná, built from
-                            public DERAL data with full ETL pipeline and geographic layer integration.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>React</span>
-                            <span>Vite</span>
-                            <span>GeoJSON</span>
-                            <span>ETL Pipeline</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project13.stage1">PDF parsing and data extraction pipeline</li>
-                                <li data-i18n="project13.stage2">Data standardization and JSON generation</li>
-                                <li data-i18n="project13.stage3">GeoJSON territorial mapping integration</li>
-                                <li data-i18n="project13.stage4">Interactive React dashboard with filters</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project13.benefit">
-                                Transformed scattered PDF reports into a queryable data product with
-                                territorial filtering and historical price visualization.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 14: Forest Prices Dashboard (Preços Florestais) -->
-                <div class="project-card" data-category="bi forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #2d5a27 0%, #4a7c43 100%);">
-                            <i class="fas fa-tree"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/precos-florestais.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                            <a href="https://github.com/datageoparana/precos-florestais" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="project14.title">Forest Prices Dashboard - Paraná</h3>
-                        <p data-i18n="project14.desc">
-                            Data product for monitoring forest product prices in Paraná, transforming
-                            official public compilations into actionable visualizations.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Data Wrangling</span>
-                            <span>Time Series</span>
-                            <span>JavaScript</span>
-                            <span>Dashboard</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="project14.stage1">Public data acquisition and standardization</li>
-                                <li data-i18n="project14.stage2">Unit consistency and time series curation</li>
-                                <li data-i18n="project14.stage3">Dashboard development with historical comparison</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="project14.benefit">
-                                Consolidated scattered official price data into a single interface for
-                                quick consultation and historical trend analysis.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Credito Rural Parana -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #0369a1, #0ea5e9);">
-                            <i class="fas fa-landmark"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/credito-rural-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectCredito.title">Crédito Rural Paraná</h3>
-                        <p data-i18n="projectCredito.desc">Dashboard of agricultural financing from BCB/SICOR since 2013.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>BCB API</span>
-                            <span>D3.js</span>
-                            <span>Sankey</span>
-                            <span>Treemap</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectCredito.stage1">Integration with Central Bank Olinda API</li>
-                                <li data-i18n="projectCredito.stage2">Data pipeline and aggregations by program/purpose</li>
-                                <li data-i18n="projectCredito.stage3">Interactive visualizations with D3.js and Recharts</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectCredito.benefit">First integrated public visualization of SICOR data for Paraná.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: ComexStat Parana -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #06b6d4, #22d3ee);">
-                            <i class="fas fa-ship"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/comexstat-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectComex.title">ComexStat Paraná</h3>
-                        <p data-i18n="projectComex.desc">Dashboard of Paraná exports and imports from MDIC/ComexStat data.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>ComexStat API</span>
-                            <span>D3.js</span>
-                            <span>Sankey</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectComex.stage1">ComexStat/MDIC data pipeline</li>
-                                <li data-i18n="projectComex.stage2">NCM to production chain mapping</li>
-                                <li data-i18n="projectComex.stage3">Trade flow visualizations and maps</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectComex.benefit">Consolidated view of Paraná foreign trade by production chain.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Emprego Agro Parana -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #ec4899, #f472b6);">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/emprego-agro-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectEmprego.title">Emprego Agro Paraná</h3>
-                        <p data-i18n="projectEmprego.desc">Dashboard of formal employment in Paraná agribusiness from CAGED data.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>CAGED</span>
-                            <span>D3.js</span>
-                            <span>Lollipop</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectEmprego.stage1">CAGED data extraction and processing</li>
-                                <li data-i18n="projectEmprego.stage2">Seasonality and trend analysis</li>
-                                <li data-i18n="projectEmprego.stage3">Lollipop, Bump and time series visualizations</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectEmprego.benefit">Monitoring of Paraná agricultural labor market.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Censo Parana -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #8b5cf6, #a78bfa);">
-                            <i class="fas fa-chart-pie"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/censo-parana.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectCenso.title">Censo Paraná</h3>
-                        <p data-i18n="projectCenso.desc">Dashboard of IBGE census data for Paraná municipalities.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>IBGE API</span>
-                            <span>D3.js</span>
-                            <span>Leaflet</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectCenso.stage1">IBGE census data processing</li>
-                                <li data-i18n="projectCenso.stage2">Demographic indicators calculation</li>
-                                <li data-i18n="projectCenso.stage3">Choropleth maps and comparative charts</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectCenso.benefit">Demographic analysis of 399 Paraná municipalities.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Precos Diarios -->
-                <div class="project-card" data-category="bi geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #ef4444, #f87171);">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/precos-diarios.html" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.bi">Business Intelligence</span>
-                        <h3 data-i18n="projectDiarios.title">Preços Diários</h3>
-                        <p data-i18n="projectDiarios.desc">Dashboard of daily agricultural product prices from SEAB/DERAL.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>DERAL</span>
-                            <span>D3.js</span>
-                            <span>Time Series</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectDiarios.stage1">Web scraping and ETL from DERAL</li>
-                                <li data-i18n="projectDiarios.stage2">Seasonality and regional spread analysis</li>
-                                <li data-i18n="projectDiarios.stage3">Interactive time series and filters</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectDiarios.benefit">Daily agricultural price tracking with automatic updates.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Amazon Forest MRV Framework -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #064e3b, #059669);">
-                            <i class="fas fa-globe-americas"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/iof-technology.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.carbon">Carbon Credits</span>
-                        <h3 data-i18n="projectIOF.title">Amazon Forest MRV Framework</h3>
-                        <p data-i18n="projectIOF.desc">Data ingestion pipeline designed for a 29-indicator forest monitoring framework in the Amazon basin, on a one-hectare grid, from open satellite sources.</p>
-                        <div class="project-tech">
-                            <span>Google Earth Engine</span>
-                            <span>CHIRPS</span>
-                            <span>ESRI Land Cover</span>
-                            <span>Python</span>
-                            <span>QGIS</span>
-                            <span>Watershed Modeling</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectIOF.stage1">Multi-source satellite imagery processing (CHIRPS, ESRI, WAPOR)</li>
-                                <li data-i18n="projectIOF.stage2">Biodiversity KPI framework and reporting</li>
-                                <li data-i18n="projectIOF.stage3">Indicator definitions and review</li>
-                                <li data-i18n="projectIOF.stage4">Deforestation detection and land cover change analysis</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectIOF.benefit">A documented path from raw satellite data to indicators that an auditor can trace.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Amazon Extractive Reserve (NDA) -->
-                <div class="project-card" data-category="geo forest">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #065f46, #10b981);">
-                            <i class="fas fa-leaf"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/amazon-extractive-reserve.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.carbon">Carbon Credits</span>
-                        <h3 data-i18n="projectCapital.title">Amazon Extractive Reserve Assessment</h3>
-                        <p data-i18n="projectCapital.desc">
-                            Territorial intelligence on a 1.3 million-hectare federal extractive reserve in Pará, Brazil. Vector sanitation methodology applied to SICAR, SIGEF, TerraBrasilis and RESEX layers, supporting CDRU land regularization for traditional populations.
-                        </p>
-                        <div class="project-tech">
-                            <span>QGIS</span>
-                            <span>Remote Sensing</span>
-                            <span>Python</span>
-                            <span>Conservation Planning</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectCapital.stage1">Extractive reserve boundary and zoning analysis</li>
-                                <li data-i18n="projectCapital.stage2">Land cover classification and change detection</li>
-                                <li data-i18n="projectCapital.stage3">Conservation priority area identification</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectCapital.benefit">
-                                Data-driven insights for sustainable management of protected Amazon territories
-                                supporting community livelihoods and forest conservation.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Flai Data - Ads Audience Builder -->
-                <div class="project-card" data-category="marketing bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #7c3aed, #a78bfa);">
-                            <i class="fas fa-users-cog"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/flai-data.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.marketing">Marketing Analytics</span>
-                        <h3 data-i18n="projectFlai.title">Ads Audience Builder & Conversion Analytics</h3>
-                        <p data-i18n="projectFlai.desc">
-                            Custom audience segmentation platform and conversion tracking system for
-                            multi-platform digital advertising campaigns.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Meta Ads API</span>
-                            <span>Google Ads API</span>
-                            <span>Custom Audiences</span>
-                            <span>Lookalike Modeling</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectFlai.stage1">Customer data integration and segmentation pipeline</li>
-                                <li data-i18n="projectFlai.stage2">Custom audience builder with multiple targeting criteria</li>
-                                <li data-i18n="projectFlai.stage3">Show-level conversion attribution and analytics</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectFlai.benefit">
-                                Automated audience creation reducing campaign setup time and improving
-                                targeting precision for entertainment ticket sales.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Deep Grain - Agricultural Assessment Ecuador -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #92400e, #d97706);">
-                            <i class="fas fa-seedling"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/deep-grain.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="projectDeep.title">Agricultural Land Assessment - Ecuador</h3>
-                        <p data-i18n="projectDeep.desc">
-                            Field documentation and geospatial analysis of agricultural lands across
-                            multiple Ecuadorian provinces for investment due diligence.
-                        </p>
-                        <div class="project-tech">
-                            <span>QGIS</span>
-                            <span>Field Survey</span>
-                            <span>Photo Documentation</span>
-                            <span>Land Assessment</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectDeep.stage1">Multi-region field photo documentation (Esmeraldas, Guayas, El Oro)</li>
-                                <li data-i18n="projectDeep.stage2">Geotagged asset inventory and mapping</li>
-                                <li data-i18n="projectDeep.stage3">Land suitability and infrastructure assessment</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectDeep.benefit">
-                                Comprehensive ground-truth data supporting agricultural investment
-                                decisions with verified field conditions and spatial context.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Cityview - Urban Geocoding Pipeline -->
-                <div class="project-card" data-category="geo bi">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #1e40af, #3b82f6);">
-                            <i class="fas fa-city"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/cityview.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category" data-i18n="projects.cat.geo">Geospatial</span>
-                        <h3 data-i18n="projectCity.title">Cityview: Chain Location Map, Dallas-Fort Worth</h3>
-                        <p data-i18n="projectCity.desc">588 addresses from eight chains in Texas, geocoded and turned into an interactive sales map of the Dallas-Fort Worth area.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Geocoding APIs</span>
-                            <span>QGIS</span>
-                            <span>Jupyter</span>
-                            <span>Data Pipeline</span>
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="project.stages">Development Stages</h4>
-                            <ul>
-                                <li data-i18n="projectCity.stage1">Address cleaning and merge of eight chain files</li>
-                                <li data-i18n="projectCity.stage2">Geocoding with cached results</li>
-                                <li data-i18n="projectCity.stage3">Interactive map sized by sales</li>
-                            </ul>
-                            <h4 data-i18n="project.benefit">Main Benefit</h4>
-                            <p data-i18n="projectCity.benefit">Eight spreadsheets became one map where chains and sales can be compared by place.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: LiDAR Building Heights -->
-                <div class="project-card" data-category="geo">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: linear-gradient(135deg, #0c4a6e, #0284c7);">
-                            <i class="fas fa-cube"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/lidar-building-heights.html" class="project-link" title="View case study"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                </article>
+                <article class="project-card" data-category="geo" data-slug="lidar-building-heights">
+                    <div class="project-image"><img src="assets/cards/lidar-building-heights.webp" alt="Map of building heights in Central London" width="800" height="450" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <span class="project-category">Geospatial / LiDAR</span>
-                        <h3>LiDAR Building Heights</h3>
-                        <p>
-                            Automated extraction of building heights from classified airborne LiDAR.
-                            27,338 buildings measured across 25 km&sup2; of Central London in under two minutes.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>laspy</span>
-                            <span>Rasterio</span>
-                            <span>OSMnx</span>
-                            <span>Shapely 2</span>
-                        </div>
-                        <div class="project-details">
-                            <h4>Development Stages</h4>
-                            <ul>
-                                <li>Read classified .laz, split ground vs building returns</li>
-                                <li>Build 1 m DTM via per-cell minimum Z with NN gap-fill</li>
-                                <li>Pull OSM footprints, reproject to EPSG:27700</li>
-                                <li>Vectorised point-in-polygon over class-6 returns</li>
-                                <li>Height = p95(roof Z) - DTM(centroid)</li>
-                            </ul>
-                            <h4>Main Benefit</h4>
-                            <p>
-                                One-pass repeatable pipeline replaces manual mesh inspection,
-                                turning a 400-building task into a 27,000-building dataset with
-                                spreadsheet, GeoPackage and HTML report deliverables.
-                            </p>
-                        </div>
+                        <h3><a href="projects/lidar-building-heights.html" class="card-link">LiDAR Building Heights</a></h3>
+                        <p> Automated extraction of building heights from classified airborne LiDAR. 27,338 buildings measured across 25 km&sup2; of Central London in under two minutes. </p>
+                        <div class="project-tech"><span>Python</span><span>laspy</span><span>Rasterio</span><span>OSMnx</span><span>Shapely 2</span></div>
                     </div>
-                </div>
+                </article>
+                <article class="project-card" data-category="geo" data-slug="serra-do-mar-atlas">
+                    <div class="project-image"><img src="assets/cards/serra-do-mar-atlas.webp" alt="Web map of the Serra do Mar with summits and trails" width="800" height="450" loading="lazy" decoding="async"></div>
+                    <div class="project-content">
+                        <span class="project-category" data-i18n="cs.serra-do-mar-atlas.category">Web GIS / Interactive Mapping</span>
+                        <h3><a href="projects/serra-do-mar-atlas.html" class="card-link" data-i18n="cs.serra-do-mar-atlas.title">Serra do Mar Mountaineering Atlas</a></h3>
+                        <p data-i18n="cs.serra-do-mar-atlas.card_desc">Single-file web GIS of Paraná&#x27;s Serra do Mar: 273 summits, 127 trails, 440 climbing routes and 35 protected areas with legal visiting rules, Leaflet 2D by default and Cesium 3D terrain on demand.</p>
+                        <div class="project-tech"><span>Leaflet</span><span>CesiumJS</span><span>OpenStreetMap</span><span>Python</span><span>GitHub Pages</span></div>
+                    </div>
+                </article>
+                <!-- FEATURED:END -->
+            </div>
+            <div class="projects-all">
+                <a href="projects/index.html" class="btn btn-secondary btn-large" data-i18n="projects.viewAll">See all 35 projects</a>
             </div>
         </div>
     </section>
@@ -2054,7 +777,7 @@
                             <span class="article-date">2026</span>
                         </div>
                         <h3><a href="articles/clt-em-movimento.html" data-i18n="articles.clt.title">CLT in Motion: Formal Employment in Brazil</a></h3>
-                        <p data-i18n="articles.clt.desc">Six years of formally registered jobs, from the pandemic collapse to the 2025 slowdown, with forecasts to 2027 and a data dossier on the proposed end of the 6×1 work schedule. Built from Novo CAGED microdata.</p>
+                        <p data-i18n="articles.clt.desc">Six years of formally registered jobs, from the pandemic collapse to the 2025 slowdown, set against a long-run trend back to 2007, with forecasts to 2027 and a data dossier on the proposed end of the 6×1 work schedule. Built from official CAGED microdata (Novo CAGED from 2020, legacy CAGED for 2007–2019 context).</p>
                         <div class="article-foot">
                             <span class="article-langs">PT · EN · ES</span>
                             <a class="article-readmore" href="articles/clt-em-movimento.html"><span data-i18n="articles.readmore">Read article</span> <i class="fas fa-arrow-right"></i></a>
@@ -2069,9 +792,7 @@
     <section class="clients section" id="clients">
         <div class="container">
             <h2 class="section-title" data-i18n="clients.title">Trusted By</h2>
-            <p class="section-subtitle" data-i18n="clients.subtitle">
-                Companies and organizations I've had the pleasure to work with
-            </p>
+            <p class="section-subtitle" data-i18n="clients.subtitle">From startups to government agencies — a few of the teams I've worked with</p>
 
             <div class="clients-marquee" data-marquee>
               <div class="marquee-track" data-marquee-track>
@@ -2198,9 +919,7 @@
     <section class="contact section" id="contact">
         <div class="container">
             <h2 class="section-title" data-i18n="contact.title">Get In Touch</h2>
-            <p class="section-subtitle" data-i18n="contact.subtitle">
-                Ready to transform your data into insights? Let's discuss your project.
-            </p>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Have a dataset that needs sense made of it? Let's talk.</p>
 
             <div class="contact-content">
                 <div class="contact-info">
@@ -2254,10 +973,7 @@
                 <div class="contact-cta">
                     <div class="cta-card">
                         <h3 data-i18n="contact.cta.title">Let's Work Together</h3>
-                        <p data-i18n="contact.cta.desc">
-                            Whether you need geospatial analysis, data visualization, carbon credit assessment,
-                            or marketing analytics, I'm here to help turn your data into actionable insights.
-                        </p>
+                        <p data-i18n="contact.cta.desc">I usually start with a quick call to understand the problem. No pitch, no slides — just figuring out if I can help and how.</p>
                         <a href="mailto:avnerpaesgomes@gmail.com" class="btn btn-primary btn-large">
                             <i class="fas fa-paper-plane"></i>
                             <span data-i18n="contact.cta.button">Send Message</span>
@@ -2275,10 +991,7 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="logo-mark">
-                        <picture>
-                            <source srcset="assets/logo2.webp" type="image/webp" />
-                            <img src="assets/logo2.png" alt="Avner Gomes logo" class="logo-img" width="40" height="40" />
-                        </picture>
+                        <img src="assets/logo1-96.webp" alt="" class="logo-img" width="32" height="32" loading="lazy">
                         Avner Gomes
                     </div>
                     <p data-i18n="footer.tagline">Forest Engineer & Data Scientist</p>
@@ -2319,9 +1032,9 @@
           url: 'https://script.google.com/macros/s/AKfycbwdSLK3K9_D39sc0UfzYZIM1QEMLxMUudSneAELoqcJjM5ExTSq7ZmMilNzYDx5QK5iMA/exec'
         };
     </script>
-    <script src="js/translations.js"></script>
-    <script src="js/translations-cs2026.js"></script>
-    <script src="js/main.js"></script>
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/translations-cs2026.js"></script>
+    <script defer src="js/main.js"></script>
     <!-- Cinematic motion stack (vendored, local — no CDN runtime dependency) -->
     <script defer src="js/vendor/gsap.min.js"></script>
     <script defer src="js/vendor/ScrollTrigger.min.js"></script>

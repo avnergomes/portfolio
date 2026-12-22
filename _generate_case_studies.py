@@ -447,4 +447,5 @@ def main():
 
 
 if __name__ == "__main__":
+    raise SystemExit("Superseded: the pages were edited after generation. Edit projects/*.html directly.")
     main()

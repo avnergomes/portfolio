@@ -3,7 +3,7 @@
 Writes:
   projects/<slug>.html          one page per entry in CASES
   js/translations-cs2026.js     every string (pages + cards), merged into `translations`
-  index.html                    cards between the CS2026 markers (idempotent)
+  index.html                    featured cards; projects/index.html gets every card
 
 Each text field is a dict {en, es, pt}. The HTML carries the English text plus a
 data-i18n key, so the page reads fine with JS off and main.js swaps the language.
@@ -12,6 +12,7 @@ import json
 from html import escape
 from pathlib import Path
 
+from _build_featured import build as build_featured
 from _cases_2027 import CASES_2027
 
 ROOT = Path(__file__).parent
@@ -709,11 +710,10 @@ def render_page(c):
     <meta property="og:image" content="https://avnergomes.github.io/portfolio/assets/og-image.png">
     <title>{escape(title_en)} | Avner Gomes</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="../assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/icons.css">
     <style>
         .project-hero {{ background: {c['gradient']}; color: white; padding: 6rem 0 4rem; margin-top: 80px; }}
         .project-hero .container {{ max-width: 1080px; }}
@@ -752,36 +752,35 @@ def render_page(c):
     </style>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
+    <nav class="navbar" id="navbar" aria-label="Primary">
+        <div class="nav-container">
             <a href="../index.html" class="nav-logo">
-                <picture>
-                    <source srcset="../assets/logo1.webp" type="image/webp" />
-                    <img src="../assets/logo1.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                </picture>
-                <span class="logo-text">Avner Gomes</span>
+                <img src="../assets/logo1-96.webp" alt="Avner Gomes" class="logo-img" width="40" height="40">
             </a>
-            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-            <div class="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="../index.html#projects" data-i18n="nav.projects">Projects</a></li>
-                    <li><a href="../index.html#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="../index.html#contact" data-i18n="nav.contact">Contact</a></li>
-                </ul>
-                <div class="nav-actions">
-                    <div class="language-selector">
-                        <button class="lang-btn active" data-lang="en">EN</button>
-                        <button class="lang-btn" data-lang="es">ES</button>
-                        <button class="lang-btn" data-lang="pt">PT</button>
-                    </div>
-                </div>
+            <div class="language-selector" role="group" aria-label="Language">
+                <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="es">ES</button>
+                <button type="button" class="lang-btn" data-lang="pt">PT</button>
             </div>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li class="nav-item"><a href="../index.html#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li class="nav-item"><a href="../index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                <li class="nav-item"><a href="../projects/index.html" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#articles" class="nav-link" data-i18n="nav.articles">Articles</a></li>
+                <li class="nav-item"><a href="../index.html#clients" class="nav-link" data-i18n="nav.clients">Clients</a></li>
+                <li class="nav-item"><a href="../index.html#testimonials" class="nav-link" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
     <section class="project-hero">
         <div class="container">
-            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
             <h1><span data-i18n="{k}.title">{escape(title_en)}</span><span class="badge" data-i18n="cs.ui.badge">Case Study</span></h1>
             {t(f'{k}.subtitle', c['subtitle'], 'p', ' class="subtitle"')}
             <div class="project-meta">
@@ -817,7 +816,7 @@ def render_page(c):
             </div>
 {section_list(c, 'deliverables', 'cs.ui.deliverables')}{section_list(c, 'limits', 'cs.ui.limits')}{note}
             <div style="text-align: center; margin-top: 3rem;">
-                <a href="../index.html#projects" class="btn btn-primary"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
+                <a href="index.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
             </div>
         </div>
     </section>
@@ -827,10 +826,7 @@ def render_page(c):
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="logo-mark">
-                        <picture>
-                            <source srcset="../assets/logo2.webp" type="image/webp" />
-                            <img src="../assets/logo2.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
-                        </picture>
+                        <img src="../assets/logo1-96.webp" alt="" class="logo-img" width="32" height="32" loading="lazy">
                         Avner Gomes
                     </div>
                     <p>Forest Engineer & Data Scientist</p>
@@ -838,15 +834,15 @@ def render_page(c):
                 <div class="footer-social">
                     <a href="https://github.com/avnergomes" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/avnergomes" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:avnergomes@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="mailto:avnerpaesgomes@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
             <div class="footer-bottom"><p>&copy; 2026 Avner Gomes. All rights reserved.</p></div>
         </div>
     </footer>
-    <script src="../js/translations.js"></script>
-    <script src="../js/translations-cs2026.js"></script>
-    <script src="../js/main.js"></script>
+    <script defer src="../js/translations.js"></script>
+    <script defer src="../js/translations-cs2026.js"></script>
+    <script defer src="../js/main.js"></script>
 </body>
 </html>
 """
@@ -854,39 +850,40 @@ def render_page(c):
 
 def render_card(c):
     k = f"cs.{c['slug']}"
-    tech = "\n".join(f"                            <span>{escape(x)}</span>" for x in c["card_tech"])
-    stages = "\n".join(
-        f"                                <li data-i18n=\"{k}.method{i}\">{escape(tri['en'])}</li>"
-        for i, tri in enumerate(c["method"][:3], 1)
-    )
-    return f"""                <!-- Project 2026: {c['title']['en']} -->
-                <div class="project-card" data-category="{c['data_category']}">
-                    <div class="project-image">
-                        <div class="project-placeholder" style="background: {c['gradient']};">
-                            <i class="fas {c['icon']}"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="projects/{c['slug']}.html" class="project-link" title="View project details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+    title = escape(c["title"]["en"])
+    tech = "".join(f"<span>{escape(x)}</span>" for x in c["card_tech"][:5])
+    if (ROOT / "assets" / "cards" / f"{c['slug']}.webp").exists():
+        alt = escape(CARD_ALT.get(c["slug"], f"Illustration of {c['title']['en']}"), quote=True)
+        image = (
+            f'<img src="../assets/cards/{c["slug"]}.webp" alt="{alt}" '
+            'width="800" height="450" loading="lazy" decoding="async">'
+        )
+    else:
+        image = (
+            f'<div class="project-placeholder" style="background: {c["gradient"]};" aria-hidden="true">'
+            f'<i class="fas {c["icon"]}"></i></div>'
+        )
+    return f"""                <article class="project-card" data-category="{c['data_category']}" data-slug="{c['slug']}">
+                    <div class="project-image">{image}</div>
                     <div class="project-content">
                         <span class="project-category" data-i18n="{k}.category">{escape(c['category']['en'])}</span>
-                        <h3 data-i18n="{k}.title">{escape(c['title']['en'])}</h3>
+                        <h3><a href="{c['slug']}.html" class="card-link" data-i18n="{k}.title">{title}</a></h3>
                         <p data-i18n="{k}.card_desc">{escape(c['card_desc']['en'])}</p>
-                        <div class="project-tech">
-{tech}
-                        </div>
-                        <div class="project-details">
-                            <h4 data-i18n="cs.ui.stages">Development Stages</h4>
-                            <ul>
-{stages}
-                            </ul>
-                            <h4 data-i18n="cs.ui.benefit">Main Benefit</h4>
-                            <p data-i18n="{k}.card_benefit">{escape(c['card_benefit']['en'])}</p>
-                        </div>
+                        <div class="project-tech">{tech}</div>
                     </div>
-                </div>
+                </article>
 """
+
+
+CARD_ALT = {
+    "eudr-deforestation-verification": "Bars: 1,405.6 ha of global tree-cover loss against 25.34 ha of confirmed native vegetation removal",
+    "transit-corridor-parcels": "36% of the parcels hold 62% of the taxable value within a quarter mile of the line",
+    "carbon-land-assessment": "Hectares in each of the seven assessed areas, from Niassa (335,385) to Kampong Thom (35,108)",
+    "datageo-comando": "Map of the 399 municipalities of Paraná",
+    "corridor-impervious-surface": "Timeline of the years measured in each of the six corridors",
+    "landsat-timelapse-parana": "Landsat view of Ortigueira, Paraná",
+    "serra-do-mar-atlas": "Web map of the Serra do Mar with summits and trails"
+}
 
 
 def write_translations(strings):
@@ -903,26 +900,17 @@ def write_translations(strings):
 
 
 START, END = "<!-- CS2026:START -->", "<!-- CS2026:END -->"
-ANCHOR = "                <!-- Project 1: VBP Dashboard -->"
-TR_TAG = '    <script src="js/translations-cs2026.js"></script>\n'
 
 
 def update_index():
-    path = ROOT / "index.html"
+    """Rewrite the generated cards in projects/index.html, then refresh the featured ones on the home."""
+    path = ROOT / "projects" / "index.html"
     html = path.read_text(encoding="utf-8")
-    block = f"                {START}\n" + "\n".join(render_card(c) for c in CASES) + f"                {END}\n\n"
-    if START in html:
-        pre, rest = html.split(f"                {START}\n", 1)
-        _, post = rest.split(f"                {END}\n\n", 1)
-        html = pre + block + post
-    else:
-        assert ANCHOR in html, "card anchor not found in index.html"
-        html = html.replace(ANCHOR, block + ANCHOR, 1)
-    if TR_TAG not in html:
-        main_tag = '<script src="js/translations.js"></script>\n'
-        assert main_tag in html, "translations.js tag not found in index.html"
-        html = html.replace(main_tag, main_tag + TR_TAG, 1)
-    path.write_text(html, encoding="utf-8")
+    pre, rest = html.split(START, 1)
+    _, post = rest.split(END, 1)
+    cards = "".join(render_card(c) for c in CASES)
+    path.write_text(f"{pre}{START}\n{cards}                {END}{post}", encoding="utf-8", newline="\r\n")
+    build_featured()
 
 
 def self_check(strings):
@@ -947,7 +935,7 @@ def main():
         print(f"  wrote projects/{c['slug']}.html")
     write_translations(strings)
     update_index()
-    print(f"  {len(strings['en'])} keys x {len(LANGS)} languages, {len(CASES)} cards in index.html")
+    print(f"  {len(strings['en'])} keys x {len(LANGS)} languages, {len(CASES)} cards in projects/index.html")
 
 
 if __name__ == "__main__":

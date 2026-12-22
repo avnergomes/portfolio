@@ -25,9 +25,17 @@ html.lenis body { height: auto; }
   position: absolute;
   inset: -14%;
   z-index: 0;
-  background: var(--color-paper) url("../assets/images/hero-geo.jpg") center center / cover no-repeat;
+  background: var(--color-paper) url("../assets/images/hero-geo-1600.webp") center center / cover no-repeat;
   transform: scale(1.04);
   will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .hero-media { background-image: url("../assets/images/hero-geo-mobile.webp"); }
+  /* The text sits on the clouds here, so the wash covers the lower half */
+  .hero .hero-grade {
+    background: linear-gradient(180deg, oklch(12% 0.02 250 / 0.6) 0%, oklch(12% 0.02 250 / 0.15) 22%, oklch(12% 0.022 250 / 0.82) 52%, var(--color-paper) 100%);
+  }
 }
 
 /* Cinematic colour grade + legibility wash: darkens the left (where the
@@ -73,22 +81,22 @@ html.lenis body { height: auto; }
 .hero-scroll  { z-index: 3; }
 
 /* ---- Hero reveal "from" states (only when cinematic is active) ----
- * We animate transform + opacity ONLY (GPU-cheap). */
+ * Transform only: the text is already painted when GSAP arrives, so hiding it
+ * again would flash and push back the Largest Contentful Paint. */
 .cinematic .hero-greeting,
 .cinematic .hero-title,
 .cinematic .hero-subtitle,
 .cinematic .hero-description,
 .cinematic .hero-buttons,
 .cinematic .hero-image {
-  opacity: 0;
-  will-change: transform, opacity;
+  will-change: transform;
 }
 .cinematic .hero-greeting,
 .cinematic .hero-title,
 .cinematic .hero-subtitle,
 .cinematic .hero-description,
 .cinematic .hero-buttons {
-  transform: translateY(28px);
+  transform: translateY(14px);
 }
 .cinematic .hero-image {
   transform: scale(1.04);

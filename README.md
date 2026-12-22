@@ -70,6 +70,17 @@ portfolio/
 
 ---
 
+## Como editar os projetos
+
+- `projects/index.html` tem os cards de todos os projetos. A home mostra 8 deles.
+- Para mudar os destaques, edite `FEATURED` em `_build_featured.py` e rode `python _build_featured.py`.
+- Os casos de 2026 e 2027 vêm de `_generate_case_studies_2026.py` e `_cases_2027.py`. Rode `python _generate_case_studies_2026.py` depois de editar.
+- A imagem de cada card fica em `assets/cards/<slug>.webp` (800x450).
+- Fontes e ícones são locais (`assets/fonts`, `css/icons.css`). O arquivo de ícones só tem os glifos em uso: um ícone novo exige refazer o subconjunto.
+- Ao mudar um texto com `data-i18n`, mude também em `js/translations.js`, nos três idiomas.
+
+---
+
 ## Desenvolvimento Local
 
 Por ser um site estático puro, não é necessária nenhuma instalação.
