@@ -12,6 +12,8 @@ import json
 from html import escape
 from pathlib import Path
 
+from _cases_2027 import CASES_2027
+
 ROOT = Path(__file__).parent
 LANGS = ("en", "es", "pt")
 
@@ -603,6 +605,9 @@ CASES = [
         },
     },
 ]
+
+# Newest work first; the EUDR pilot keeps the lead.
+CASES = CASES[:1] + CASES_2027 + CASES[1:]
 
 
 def collect_strings():

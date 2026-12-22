@@ -29,11 +29,8 @@
     'sequoia-highland-camp': 'Sequoia_highland_camp_logo.png',
     'doggy-dates': 'doggydates.png',
     'kobe-interior-fabrics': 'kobe.png',
-    'one-amazon': 'one-amazon.jpg',
     'deep-grain': 'deepgrain.png',
     'flai-data': 'flaidata.svg',
-    'qatarenergy': 'qatarenergy.jpg',
-    'rebel-group': 'rebelgroup.webp'
     // green-circle, ventura-pet: no file provided -> text wordmark.
   };
   // White/very-light logos (built for dark backgrounds) -> invert on the light chip.

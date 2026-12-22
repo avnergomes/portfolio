@@ -100,7 +100,6 @@ Fazer hoje, antes do efeito SEO chegar, em modo anônimo / sem logado:
 - "C2 Paraná project"
 - "EUDR compliance pipeline Brazil consultant"
 - "MRV consultant Brazil 100,000 hectares"
-- "Internet of Forests IoF One Amazon Foundation"
 
 Anotar numa planilha simples (`baseline_2026-05.csv`): query | engine | aparece (sim/não) | posição/citação. Re-rodar a mesma lista em 4-6 semanas e medir delta.
 

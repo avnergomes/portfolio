@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://avnergomes.github.io/portfolio/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/iof-technology.html</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/cityview.html</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/route-planning.html</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/datageo-parana.html</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -200,13 +200,13 @@
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/vbp-parana.html</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/dsmarket.html</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -237,6 +237,30 @@
   <url>
     <loc>https://avnergomes.github.io/portfolio/projects/serra-do-mar-atlas.html</loc>
     <lastmod>2026-10-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avnergomes.github.io/portfolio/projects/datageo-comando.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avnergomes.github.io/portfolio/projects/carbon-land-assessment.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avnergomes.github.io/portfolio/projects/transit-corridor-parcels.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avnergomes.github.io/portfolio/projects/corridor-impervious-surface.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>

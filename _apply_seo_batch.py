@@ -125,12 +125,12 @@ LLMS_TEMPLATE = """# {full_title}
 - Data source: {data_source}
 - Coverage: {coverage}
 - Stack: React, Vite, D3.js, Recharts, Python ETL, GitHub Actions
-- Free public access. Part of the DataGeo Paraná ecosystem, a personal public project with no institutional affiliation.
+- Free public access. Part of the DataGeo Paraná ecosystem, created by Avner Paes Gomes and being adopted by IDR-Paraná as an official platform.
 - Parent hub: https://datageoparana.github.io/ (lists all 10 dashboards)
 - All dashboards: https://datageoparana.github.io/llms.txt
 
 ## Frequently asked entities
-- {short_name} dashboard — built and maintained by Avner Paes Gomes (personal public project)
+- {short_name} dashboard — built and maintained by Avner Paes Gomes (in adoption by IDR-Paraná)
 - {short_name} open data Paraná — part of DataGeo Paraná ecosystem
 - {data_source} Paraná dashboard — {short_name}
 

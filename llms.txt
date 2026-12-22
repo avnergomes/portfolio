@@ -1,6 +1,6 @@
 # Avner Paes Gomes
 
-> Senior Data Scientist and Forest Engineer based in Curitiba, Paraná, Brazil. 11+ years bridging Forest Engineering and advanced analytics. Specializes in geospatial data pipelines, remote sensing, MRV (Monitoring, Reporting, Verification) for carbon and biodiversity, business intelligence, and digital marketing analytics. Top Rated on Upwork with 100% Job Success and clients in 15+ countries (including the United States, United Kingdom, Germany, Italy, Netherlands, Hungary, Panama, Ecuador, Canada, Australia, Qatar, United Arab Emirates, Cambodia, France and Brazil). MSc Data Science from Nuclio Digital School (Barcelona, 2023). B.Sc. Forest Engineering and MBA Precision Forest Management from Universidade Federal do Paraná (UFPR). Works at IDR-Paraná (Instituto de Desenvolvimento Rural do Paraná, IAPAR/EMATER) since 2018, currently as Technical Advisor for Geoprocessing in Area 4 (Information Management) since 2024.
+> Senior Data Scientist and Forest Engineer based in Curitiba, Paraná, Brazil. 10+ years bridging Forest Engineering and advanced analytics. Specializes in geospatial data pipelines, remote sensing, MRV (Monitoring, Reporting, Verification) for carbon and biodiversity, business intelligence, and digital marketing analytics. Top Rated on Upwork with 100% Job Success and clients in 15+ countries (including the United States, United Kingdom, Germany, Italy, Netherlands, Hungary, Panama, Ecuador, Canada, Australia, Qatar, United Arab Emirates, Cambodia, France and Brazil). Master's in Data Science from Nuclio Digital School (Barcelona, 2023). B.Sc. Forest Engineering and MBA Precision Forest Management from Universidade Federal do Paraná (UFPR). Works at IDR-Paraná (Instituto de Desenvolvimento Rural do Paraná, IAPAR/EMATER) since 2018, currently as Geoprocessing Technical Advisor, responsible for Planning & Data Intelligence in the Planning Department.
 
 ## Identity and contact
 - Full name: Avner Paes Gomes (also known as Avner Gomes)
@@ -13,22 +13,26 @@
 - Portfolio: https://avnergomes.github.io/portfolio/
 
 ## Featured projects
+- [DataGeo Paraná - Comando](https://avnergomes.github.io/portfolio/projects/datageo-comando.html): Situation-room web map for Paraná's 399 municipalities: 88 data layers, near-real-time monitoring, fact sheets by municipality and regional office. MapLibre GL, Supabase, Python. Interface based on the open-source God's Eye View (MIT).
+- [Land, Carbon and Population Assessment](https://avnergomes.github.io/portfolio/projects/carbon-land-assessment.html): 945,319 ha in seven areas of Cambodia, Colombia, Laos and Mozambique assessed for aDryada in 2024: land cover, current and potential carbon stock, resident population.
+- [Property Value Along a US Light Rail Corridor](https://avnergomes.github.io/portfolio/projects/transit-corridor-parcels.html): 12,352 parcels and US$57.7B in taxable value within half a mile of a proposed line, 99.8% match rate, 20 of 20 automated checks.
+- [Impervious Surface Along Six Virginia Highway Corridors](https://avnergomes.github.io/portfolio/projects/corridor-impervious-surface.html): Reproducible Python pipeline over NLCD rasters, 2011 to 2023, delivered with a runbook.
 - [EUDR Deforestation Verification Pilot](https://avnergomes.github.io/portfolio/projects/eudr-deforestation-verification.html): Plot-level deforestation-free verification for a Belgian tropical timber importer across Peru, Bolivia and Brazil: 27,817 ha checked against PRODES/DETER, JRC TMF and Hansen, with plantation harvest separated from deforestation.
 - [CAR Retification, 4,537 ha (Atlantic Forest)](https://avnergomes.github.io/portfolio/projects/car-retification-atlantic-forest.html): Rural Environmental Registry retification reconciled with SIGEF, ADA and ITR: 68 overlapping CARs, APP rebuilt from hydrography, 2008 Forest Code cut-off proven per polygon from Landsat archives.
 - [Drone Survey and Environmental Assessment, 4,132 ha](https://avnergomes.github.io/portfolio/projects/drone-farm-environmental-assessment.html): 18,780 drone photos over a farm in Campos Gerais, Paraná: orthomosaics, 11-class land use, APP and legal reserve regularity, 19.8 ha erosion inventory.
 - [25 Years of Landsat for 399 Municipalities of Paraná](https://avnergomes.github.io/portfolio/projects/landsat-timelapse-parana.html): Vertical Landsat timelapse (2000-2025) for every municipality in Paraná plus a ranking of visible landscape change.
 - [Serra do Mar Mountaineering Atlas](https://avnergomes.github.io/portfolio/projects/serra-do-mar-atlas.html): Single-file web GIS: 273 summits, 127 trails, 440 climbing routes, 35 protected areas; Leaflet 2D and Cesium 3D. Live: https://avnergomes.github.io/serra-do-mar-webgis/
-- [IoF — Internet of Forests](https://avnergomes.github.io/portfolio/projects/iof-technology.html): MRV framework for the Amazon Basin (Panama region) with 200+ satellite layers, hectare-grid model, 29 environmental KPIs across 6 thematic groups, 100,000+ hectares verified for EUDR compliance. Client: One Amazon Foundation + AECOM.
+- [Amazon Forest MRV Framework](https://avnergomes.github.io/portfolio/projects/iof-technology.html): Design of the data ingestion pipeline for a 29-indicator forest monitoring framework in the Amazon basin, on a one-hectare grid.
 - [Amazon Extractive Reserve Land Regularization](https://avnergomes.github.io/portfolio/projects/amazon-extractive-reserve.html): Territorial intelligence on a 1.3 million-hectare federal extractive reserve in Pará, Brazil. Vector sanitation methodology isolating community zones from conflict claims for CDRU land regularization.
-- [Cityview — Urban Geocoding Pipeline](https://avnergomes.github.io/portfolio/projects/cityview.html): Production-grade geocoding pipeline for the Dallas-Fort Worth metropolitan area. 100,000+ addresses processed with multi-provider API fallback and 98%+ match accuracy.
+- [Cityview: Chain Location Map](https://avnergomes.github.io/portfolio/projects/cityview.html): 588 addresses from eight chains in Texas, geocoded into an interactive sales map of the Dallas-Fort Worth area.
 - [International Sales BI Dashboard (KOBE Interior Fabrics)](https://avnergomes.github.io/portfolio/projects/bi-international.html): Power BI + GeoPandas dashboard over 1,000+ postal areas across United Kingdom and Germany with daily refresh, adopted in weekly executive reviews.
 - [LiDAR Building Heights — Central London](https://avnergomes.github.io/portfolio/projects/lidar-building-heights.html): Automated extraction of building heights from classified airborne LiDAR. 27,338 buildings measured across 25 km² of Central London in under two minutes. EPSG:27700.
 - [Deep Grain — Agricultural Land Assessment](https://avnergomes.github.io/portfolio/projects/deep-grain.html): Investment-grade agricultural assessment in Ecuador (Esmeraldas, Guayas, El Oro). Geotagged field surveys combined with Sentinel-2 and Landsat NDVI analysis.
 - [Carbon Credit Generation Assessment](https://avnergomes.github.io/portfolio/projects/carbon-credit.html): Multi-temporal Landsat / Sentinel-2 NDVI analysis with biomass and tCO2e sequestration modeling for forest-restoration carbon projects in Brazil.
 - [Flai Data — Multi-Channel Ads Analytics](https://avnergomes.github.io/portfolio/projects/flai-data.html): Streamlit + Python platform unifying Google Ads, Meta Ads, TikTok Ads with live ticket sales across 30+ cities and FX normalization.
 - [WebGIS Platform Consulting — Orbify](https://avnergomes.github.io/portfolio/projects/webgis-consulting.html): UX evaluation and prioritized improvement backlog for a satellite-imagery WebGIS product. Cambodia / remote.
-- [Distance and Duration Matrix](https://avnergomes.github.io/portfolio/projects/route-planning.html): 1.3 million-plus OSM route pairs generated with OSMnx and OpenRouteService fallback, validated GeoPackage output.
-- [DataGeo Paraná](https://avnergomes.github.io/portfolio/projects/datageo-parana.html): Personal public project (no affiliation to IDR-Paraná): ecosystem of 10 interactive React dashboards on Paraná public data (agribusiness, employment, health, public safety, demographics) from 8 official sources. Built with React, Vite, D3.js, Recharts, Leaflet, Python ETL, Google Apps Script analytics. 50,000+ views. Live: datageoparana.github.io.
+- [Distance and Duration Matrix](https://avnergomes.github.io/portfolio/projects/route-planning.html): Road distance and driving time for 262,443 pairs among 1,671 customer addresses, on a self-hosted OSRM server.
+- [DataGeo Paraná](https://avnergomes.github.io/portfolio/projects/datageo-parana.html): Created by Avner Paes Gomes and being adopted by IDR-Paraná as an official platform: 10 interactive dashboards on Paraná public data (agribusiness, employment, health, public safety, demographics) from 8 official sources, covering 399 municipalities. 50,000+ views. Live: https://datageoparana.github.io
 - [Crédito Rural Paraná](https://avnergomes.github.io/portfolio/projects/credito-rural-parana.html): First integrated public visualisation of BCB/SICOR rural credit data for Paraná since 2013. Flows by program (PRONAF, PRONAMP), purpose, and chain with Sankey and treemap.
 - [ComexStat Paraná](https://avnergomes.github.io/portfolio/projects/comexstat-parana.html): Consolidated view of Paraná foreign trade by production chain. MDIC/ComexStat data with NCM-to-chain mapping.
 - [Emprego Agro Paraná](https://avnergomes.github.io/portfolio/projects/emprego-agro-parana.html): Monitoring surface for Paraná's agricultural labour market from CAGED data — seasonality, trends, and chain-level breakdown.
@@ -39,7 +43,7 @@
 - [Água Segura — Water Management WebGIS](https://avnergomes.github.io/portfolio/projects/agua-segura.html): WebGIS and data panel for the Água Segura program (IDR-Paraná and SANEPAR): interactive map by ottobasin, regional selection and program materials for 44 water sources and 98 ottobasins.
 - [Des Arts — Wine Bar WebGIS](https://avnergomes.github.io/portfolio/projects/des-arts-webgis.html): Investor due diligence WebGIS for a wine bar acquisition in Lucca, Italy. Walking isochrones, competitor positioning, tourism demand modelling.
 - [VBP Paraná — Gross Production Value](https://avnergomes.github.io/portfolio/projects/vbp-parana.html): DataGeo Paraná dashboard (React, D3.js, Python ETL) of Paraná's Gross Production Value by municipality, productive chain and year, from SEAB/DERAL open data (2012-2024).
-- [DSMarket Capstone (MSc)](https://avnergomes.github.io/portfolio/projects/dsmarket.html): End-to-end supermarket resupply pipeline. EDA, clustering, time-series forecasting (Random Forest, LSTM), model deployment.
+- [DSMarket Capstone (Master's)](https://avnergomes.github.io/portfolio/projects/dsmarket.html): End-to-end supermarket resupply pipeline. EDA, clustering, time-series forecasting (Random Forest, LSTM), model deployment.
 - [3D Land-Development Visualization](https://avnergomes.github.io/portfolio/projects/land-development.html): LiDAR/DEM pipeline to STL terrain model with schematic and satellite map books.
 
 ## Services
@@ -54,25 +58,24 @@
 - Technical Advisory (retainer): analysis and model review, experiment design validation, proposal and scope support.
 
 ## Skills
-- Programming: Python (pandas, NumPy, scikit-learn, PyTorch, LightGBM, Prophet), R, SQL (PostgreSQL, BigQuery, SQLite, Supabase), Bash, Git.
+- Programming: Python (pandas, NumPy, scikit-learn, PyTorch, LightGBM, Prophet), R, SQL (PostgreSQL, SQLite, Supabase), Bash, Git.
 - Data engineering: ETL/ELT, Airflow, dbt, Prefect, web scraping (Playwright, BeautifulSoup, Selenium), CI/CD (GitHub Actions).
-- Cloud: Google Cloud (BigQuery, Earth Engine, Cloud Run), AWS (S3, EC2), Supabase, Vercel, Docker.
+- Cloud: Google Cloud (Earth Engine, Cloud Run), AWS (S3, EC2), Supabase, Vercel, Docker.
 - Machine learning and MLOps: time-series forecasting (LSTM, Random Forest, ARIMA, Prophet), clustering (K-Means, HDBSCAN), regression, classification.
 - Business intelligence: Power BI (DAX, Power Query), Tableau, Looker Studio, React + D3.js / Recharts, Plotly, Streamlit.
 - Geospatial: QGIS, ArcGIS, Google Earth Engine, PostGIS, GeoPandas, Leaflet, OSMnx, Sentinel-2, Landsat, LiDAR/DEM processing, NDVI analysis.
 - Forestry and environmental: MRV, EUDR compliance, carbon sequestration, deforestation monitoring, forest inventory, watershed modeling, ESG indicators, SICAR / SIGEF / RESEX / CDRU land regularization.
 
 ## Education
-- MSc Data Science, Nuclio Digital School, Barcelona, 2023.
+- Master's in Data Science, Nuclio Digital School, Barcelona, 2023.
 - MBA Precision Forest Management, UFPR (Universidade Federal do Paraná), 2018.
 - B.Sc. Forest Engineering, UFPR, 2013.
 
 ## Languages
 - Portuguese (native)
-- English (C1 Advanced, Oxford-certified)
+- English (C1)
 - Spanish (B1 intermediate)
 
 ## Optional
 - [Sitemap](https://avnergomes.github.io/portfolio/sitemap.xml)
-- [Full portfolio document (EN, PDF)](https://avnergomes.github.io/portfolio/Avner%20Gomes_Portfolio_EN.pdf)
 - [Detailed bio and project descriptions](https://avnergomes.github.io/portfolio/llms-full.txt)

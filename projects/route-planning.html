@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Route Planning Matrix - Distance and duration matrix for logistics optimization">
+    <meta name="description" content="Road distance and driving time for 262,443 address pairs, computed on a self-hosted OSRM server.">
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://avnergomes.github.io/portfolio/projects/route-planning.html">
     <title>Route Planning Matrix | Avner Gomes</title>
@@ -76,11 +76,11 @@
         <div class="container">
             <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="project.backToProjects">Back to Projects</span></a>
             <h1 data-i18n="project9.pageTitle">Distance & Duration Matrix for Route Planning</h1>
-            <p class="subtitle" data-i18n="project9.heroDesc">Validated distance and duration matrices for logistics optimization, transforming raw GPS coordinates into reliable travel time estimates.</p>
+            <p class="subtitle" data-i18n="project9.heroDesc">Road distance and driving time between 1,671 customer addresses, replacing straight-line estimates in a service company's daily planning.</p>
             <div class="project-meta">
                 <div class="meta-item"><i class="fas fa-folder"></i><span data-i18n="projects.cat.geo">Geospatial</span></div>
-                <div class="meta-item"><i class="fas fa-calendar"></i><span>2024</span></div>
-                <div class="meta-item"><i class="fas fa-map-marker-alt"></i><span data-i18n="project9.location">Various</span></div>
+                <div class="meta-item"><i class="fas fa-calendar"></i><span>2025 - 2026</span></div>
+                <div class="meta-item"><i class="fas fa-map-marker-alt"></i><span data-i18n="project9.location">United States</span></div>
             </div>
         </div>
     </section>
@@ -89,19 +89,19 @@
         <div class="container">
             <div class="content-section">
                 <h2 data-i18n="project.overview">Project Overview</h2>
-                <p data-i18n="project9.overview1">Built validated distance and duration matrices from raw GPS coordinates for logistics route planning. The project addressed the challenge of unreliable travel time estimates that were causing inefficient delivery scheduling and wasted mileage.</p>
-                <p data-i18n="project9.overview2">The solution included coordinate validation, multi-provider routing with fallback logic, and comprehensive error handling to ensure the logistics team could trust the data for planning decisions.</p>
+                <p data-i18n="project9.overview1">A service company in the United States plans its days around which customers live close to each other. Its spreadsheet used straight-line distance. My first version, in 2025, moved it to road distance but still estimated travel time from a flat average speed.</p>
+                <p data-i18n="project9.overview2">In 2026 I rebuilt it: repaired the coordinates damaged by a spreadsheet locale, set up an OSRM routing server from OpenStreetMap, and routed every pair of customers within 3 miles, plus every customer to every company site.</p>
                 <div class="highlight-box">
-                    <p data-i18n="project9.highlight">Route planning went from guesswork to data-driven, reducing wasted mileage and improving delivery window accuracy.</p>
+                    <p data-i18n="project9.highlight">100% of pairs routed, and 306,173 of 306,173 passed the check that road distance is never shorter than the straight line.</p>
                 </div>
             </div>
 
             <div class="content-section">
                 <h2 data-i18n="project.keyMetrics">Key Metrics</h2>
                 <div class="kpi-grid">
-                    <div class="kpi-card"><div class="number">100s</div><div class="label" data-i18n="project9.metric1">Stops Processed</div></div>
-                    <div class="kpi-card"><div class="number">O-D</div><div class="label" data-i18n="project9.metric2">Matrix Generated</div></div>
-                    <div class="kpi-card"><div class="number">99%</div><div class="label" data-i18n="project9.metric3">Validation Rate</div></div>
+                    <div class="kpi-card"><div class="number">1,671</div><div class="label" data-i18n="project9.metric1">Customer addresses</div></div>
+                    <div class="kpi-card"><div class="number">262,443</div><div class="label" data-i18n="project9.metric2">Pairs within 3 miles</div></div>
+                    <div class="kpi-card"><div class="number">100%</div><div class="label" data-i18n="project9.metric3">Pairs with a road route</div></div>
                 </div>
             </div>
 
@@ -112,14 +112,14 @@
                     <li data-i18n="project9.tech1">GPS coordinate validation and cleaning</li>
                     <li data-i18n="project9.tech2">Duplicate and outlier detection</li>
                     <li data-i18n="project9.tech3">Address geocoding verification</li>
-                    <li data-i18n="project9.tech4">Coordinate precision standardization</li>
+                    <li data-i18n="project9.tech4">Repair of coordinates broken by the spreadsheet locale</li>
                 </ul>
                 <h3 data-i18n="project9.routing">Routing Calculation</h3>
                 <ul>
-                    <li data-i18n="project9.rt1">Primary routing API integration</li>
-                    <li data-i18n="project9.rt2">Fallback provider for failed routes</li>
-                    <li data-i18n="project9.rt3">Traffic-adjusted duration estimates</li>
-                    <li data-i18n="project9.rt4">Error logging and reporting</li>
+                    <li data-i18n="project9.rt1">Self-hosted OSRM server built from OpenStreetMap</li>
+                    <li data-i18n="project9.rt2">Straight-line filter at 3 miles before routing</li>
+                    <li data-i18n="project9.rt3">Driving times from the road network, without live traffic</li>
+                    <li data-i18n="project9.rt4">Distance from each address to the nearest road, for review</li>
                 </ul>
             </div>
 
@@ -127,11 +127,11 @@
                 <h2 data-i18n="project.technologies">Technologies Used</h2>
                 <div class="tech-stack">
                     <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Routing APIs</span>
+                    <span class="tech-tag">OpenStreetMap</span>
                     <span class="tech-tag">GeoPandas</span>
                     <span class="tech-tag">Pandas</span>
                     <span class="tech-tag">OSRM</span>
-                    <span class="tech-tag">Google Maps API</span>
+                    <span class="tech-tag">Docker</span>
                 </div>
             </div>
 
@@ -139,7 +139,7 @@
                 <h2 data-i18n="project.deliverables">Deliverables</h2>
                 <ul>
                     <li data-i18n="project9.del1">Origin-destination distance matrix</li>
-                    <li data-i18n="project9.del2">Duration matrix with traffic estimates</li>
+                    <li data-i18n="project9.del2">Driving time matrix</li>
                     <li data-i18n="project9.del3">Validation report with error analysis</li>
                     <li data-i18n="project9.del4">Reusable routing calculation pipeline</li>
                 </ul>
