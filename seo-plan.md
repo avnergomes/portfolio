@@ -287,7 +287,6 @@ Estrutura prevista (~80 linhas):
 - Technical Advisory (retainer)
 
 ## Optional
-- [Full portfolio EN PDF](https://avnergomes.github.io/portfolio/Avner Gomes_Portfolio_EN.pdf)
 - [Sitemap](https://avnergomes.github.io/portfolio/sitemap.xml)
 ```
 

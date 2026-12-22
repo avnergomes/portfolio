@@ -1,14 +1,14 @@
 # Avner Paes Gomes — Detailed bio and project descriptions
 
-Last updated: 2026-05-13
+Last updated: 2026-12-21
 
 ## Bio
 
-Avner Paes Gomes (also known as Avner Gomes) is a Senior Data Scientist and Forest Engineer based in Curitiba, Paraná, Brazil. He has 11+ years of experience bridging Forest Engineering and advanced analytics, architecting scalable Python and GIS data pipelines, machine-learning models, MLOps workflows, and business-intelligence systems for environmental analytics and MRV (Monitoring, Reporting, Verification). He has verified carbon credits across 100,000+ hectares and 29 KPIs for international clients in 15+ countries.
+Avner Paes Gomes (also known as Avner Gomes) is a Senior Data Scientist and Forest Engineer based in Curitiba, Paraná, Brazil. He has 10+ years of experience bridging Forest Engineering and advanced analytics, architecting scalable Python and GIS data pipelines, machine-learning models, MLOps workflows, and business-intelligence systems for environmental analytics and MRV (Monitoring, Reporting, Verification). For aDryada he assessed the carbon potential of 945,319 ha in four countries. He works with international clients in 15+ countries.
 
-He is Top Rated on Upwork with 100% Job Success and 5.0/5.0 average rating across 14+ reviewed projects, serving clients in the United States, United Kingdom, Germany, Panama, Ecuador, Cambodia, France, and Brazil. He holds an MSc in Data Science from Nuclio Digital School (Barcelona, 2023), an MBA in Precision Forest Management from UFPR (Federal University of Paraná, 2018), and a B.Sc. in Forest Engineering from UFPR (2013). He is also Oxford-certified in English (C1 Advanced) and intermediate in Spanish (B1).
+He is Top Rated on Upwork with 100% Job Success and 5.0/5.0 average rating across 14+ reviewed projects, serving clients in the United States, United Kingdom, Germany, Panama, Ecuador, Cambodia, France, and Brazil. He holds a Master's in Data Science from Nuclio Digital School (Barcelona, 2023), an MBA in Precision Forest Management from UFPR (Federal University of Paraná, 2018), and a B.Sc. in Forest Engineering from UFPR (2013). He is also advanced in English (C1) and intermediate in Spanish (B1).
 
-Since 2018 he has worked at IDR-Paraná (Instituto de Desenvolvimento Rural do Paraná, IAPAR/EMATER), the State Rural Development Institute of Paraná. Currently he is Technical Advisor for Geoprocessing in Area 4 (Information Management), coordinating data across 399 municipalities and 23 regional offices. In parallel he runs an international freelance practice on Upwork and maintains DataGeo Paraná, a personal public project of 10 open-data dashboards on Paraná with no affiliation to IDR-Paraná.
+Since 2018 he has worked at IDR-Paraná (Instituto de Desenvolvimento Rural do Paraná, IAPAR/EMATER), the State Rural Development Institute of Paraná. Currently he is Geoprocessing Technical Advisor, responsible for Planning & Data Intelligence in the Planning Department. In parallel he runs an international freelance practice on Upwork and maintains DataGeo Paraná, 10 open-data dashboards on Paraná that he created and that IDR-Paraná is adopting as an official platform.
 
 His expertise covers Geographic Information Systems (GIS), PostGIS, Google Earth Engine, remote sensing (Sentinel-2, Landsat), LiDAR/DEM processing, Python data engineering, machine learning, MLOps, business intelligence (Power BI, Tableau, Looker Studio), digital marketing analytics (Google Ads, Meta Ads, TikTok Ads), and forest and environmental analytics (MRV, EUDR compliance, carbon sequestration, deforestation monitoring, watershed modeling, SICAR / SIGEF / RESEX / CDRU land regularization).
 
@@ -27,21 +27,28 @@ His expertise covers Geographic Information Systems (GIS), PostGIS, Google Earth
 
 ## Current role
 
-**Technical Advisor for Geoprocessing — IDR-Paraná (IAPAR/EMATER)**
-Curitiba, Brazil. 2018 to present. Area 4 (Information Management) since 2024.
+**Geoprocessing Technical Advisor, IDR-Paraná (IAPAR/EMATER)**
+Curitiba, Brazil. 2018 to present.
 
-Coordinates the regional Geographic Information System, supporting institutional planning and cooperation terms with 399 municipalities and 23 regional offices. Elaborated forest restoration and carbon-credit feasibility studies, deforestation time-series monitoring, carbon-sequestration estimation, watershed modeling, and financial viability analysis. Designed training programs for farmers and internal staff.
+Responsible for Planning & Data Intelligence in the Planning Department, with systems that serve 399 municipalities and 23 regional offices. Built the data layers, pipelines and access control of DataGeo Paraná - Comando, a situation-room map with 88 layers. Earlier work includes forest restoration and carbon-credit feasibility studies, deforestation time series and watershed modeling.
+
+## New in 2026
+
+- [DataGeo Paraná - Comando](https://avnergomes.github.io/portfolio/projects/datageo-comando.html): Situation-room web map for Paraná's 399 municipalities: 88 data layers, near-real-time monitoring, fact sheets by municipality and regional office. MapLibre GL, Supabase, Python. Interface based on the open-source God's Eye View (MIT).
+- [Land, Carbon and Population Assessment](https://avnergomes.github.io/portfolio/projects/carbon-land-assessment.html): 945,319 ha in seven areas of Cambodia, Colombia, Laos and Mozambique assessed for aDryada in 2024: land cover, current and potential carbon stock, resident population.
+- [Property Value Along a US Light Rail Corridor](https://avnergomes.github.io/portfolio/projects/transit-corridor-parcels.html): 12,352 parcels and US$57.7B in taxable value within half a mile of a proposed line, 99.8% match rate, 20 of 20 automated checks.
+- [Impervious Surface Along Six Virginia Highway Corridors](https://avnergomes.github.io/portfolio/projects/corridor-impervious-surface.html): Reproducible Python pipeline over NLCD rasters, 2011 to 2023, delivered with a runbook.
 
 ## Selected freelance projects (Upwork, 2021–present)
 
-### IoF — Internet of Forests (Panama / Amazon Basin, One Amazon Foundation + AECOM)
-Designed and deployed a scalable geospatial ingestion pipeline (Python, Google Earth Engine, PostGIS) processing 200+ satellite layers into a hectare-grid MRV model with uncertainty quantification. Delivered 29 environmental KPIs across 6 thematic groups and verified carbon credits on 100,000+ hectares for EUDR compliance.
+### Amazon Forest MRV Framework
+Designed the data ingestion pipeline (Python, Google Earth Engine, PostGIS) for a 29-indicator MRV framework on a one-hectare grid, with processing notebooks for five data sources. Credit verification was not in scope.
 
 ### Amazon Extractive Reserve Land Regularization (Pará, Brazil)
 Built a territorial intelligence package on a 1.3 million-hectare federal extractive reserve (client under NDA). Stack: Python, PostGIS, SICAR / SIGEF / TerraBrasilis / RESEX layers. Applied a vector-sanitation methodology to isolate community zones from conflict claims, supporting CDRU land regularization for traditional populations.
 
-### Cityview — Urban Geocoding Pipeline (Dallas-Fort Worth, USA)
-Implemented a production-grade urban geocoding pipeline in Python with multi-provider API fallback and quality scoring. Processed 100,000+ addresses and achieved 98%+ match accuracy, reducing location errors on messy real-world data.
+### Cityview: Chain Location Map (Dallas-Fort Worth, USA)
+588 addresses from eight chains in Texas, geocoded into an interactive sales map of the Dallas-Fort Worth area.
 
 ### JW Hulme Co. — Market Share and CRM Analytics (USA)
 Delivered Market Share and CRM analytics by CBSA for a US apparel brand (Python, SQL, Power BI). Mapped internal CRM data against external benchmarks to surface underserved metropolitan areas and reallocate marketing spend across the US apparel footprint.
@@ -61,18 +68,18 @@ Investment-grade agricultural land assessment combining geotagged field surveys 
 ### Flai Data — Multi-Channel Ads and Ticket Sales Analytics (USA / LATAM)
 Built a Streamlit and Python multi-channel analytics platform unifying Google Ads, Meta Ads, and TikTok Ads with live ticket-sales feeds, FX normalization, and a ROAS / CPA / conversions-per-ticket KPI layer across 30+ cities. Cut campaign-setup time by approximately 70%.
 
-### aDryada and others — Carbon and Forestry feasibility (Brazil)
-Delivered forest-restoration and carbon-credit feasibility studies using multi-temporal Landsat / Sentinel-2 imagery, NDVI time series, biomass and tCO2e sequestration modelling. Produced quantitative go/no-go economic recommendations for each project area.
+### aDryada: Land, Carbon and Population Assessment (Cambodia, Colombia, Laos, Mozambique)
+Seven assessment reports in 2024 over 945,319 ha: land cover, current and potential carbon stock from literature values by class, and resident population from building counts, to size forest restoration and carbon credit potential. Feasibility estimates, not issued credits.
 
-### Distance and Duration Matrix (multi-country)
-Generated a 1.3 million-plus OSM route-pair distance and duration matrix using OSMnx with OpenRouteService fallback, error handling, and validated GeoPackage export.
+### Distance and Duration Matrix (USA)
+Road distance and driving time for 262,443 pairs among 1,671 customer addresses, on a self-hosted OSRM server built from OpenStreetMap. 306,173 of 306,173 consistency checks passed.
 
 ### 3D Land-Development Visualization
 LiDAR/DEM to STL 3D terrain pipeline with schematic and satellite map books for land-development clients.
 
-## Personal public project: DataGeo Paraná
+## DataGeo Paraná
 
-DataGeo Paraná is a personal public project by Avner Paes Gomes. It is not an IDR-Paraná platform and has no institutional affiliation. The dashboards below are part of it.
+Avner Paes Gomes created DataGeo Paraná as a personal project. IDR-Paraná is adopting it as an official platform. The dashboards below are part of it.
 
 ### DataGeo Paraná
 Ecosystem of 10 interactive React dashboards on Paraná public data (prices, production, rural credit, foreign trade, employment, health, public safety and demographics), built on 8 official sources (DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR, IBGE), covering 399 municipalities with series from 1991 to 2025. Free access, open source. Stack: React, Vite, D3.js, Recharts, Leaflet, Python (ETL), Google Apps Script, GitHub Actions. 50,000+ views. Hosted at datageoparana.github.io. Case study: https://avnergomes.github.io/portfolio/projects/datageo-parana.html
@@ -115,13 +122,13 @@ Multi-layer geospatial analysis to identify optimal areas for forest plantation 
 ## Skills (detailed)
 
 ### Programming and data
-Python (pandas, NumPy, scikit-learn, PyTorch, LightGBM, Prophet), R, SQL (PostgreSQL, BigQuery, SQLite, Supabase), Bash/Shell, Git/GitHub.
+Python (pandas, NumPy, scikit-learn, PyTorch, LightGBM, Prophet), R, SQL (PostgreSQL, SQLite, Supabase), Bash/Shell, Git/GitHub.
 
 ### Data engineering and pipelines
 ETL/ELT, Airflow, dbt, Prefect, data modeling, data quality and monitoring, observability, data lakes/lakehouses, ingestion pipelines, web scraping (Playwright, BeautifulSoup, Selenium, Requests), data governance, CI/CD (GitHub Actions).
 
 ### Cloud and data platforms
-Google Cloud (BigQuery, Earth Engine, Cloud Run), AWS (S3, EC2 fundamentals), Supabase, Snowflake (fundamentals), Redshift (fundamentals), Vercel, Docker.
+Google Cloud (Earth Engine, Cloud Run), AWS (S3, EC2 fundamentals), Supabase, Snowflake (fundamentals), Redshift (fundamentals), Vercel, Docker.
 
 ### Machine learning, MLOps, analytics
 Time-series forecasting (LSTM, Random Forest, ARIMA, Prophet), clustering (K-Means, HDBSCAN), regression, classification, feature engineering, experimental design, model deployment, MLOps fundamentals, statistical analysis.
@@ -140,17 +147,13 @@ Google Ads, Meta Ads, TikTok Ads, GA4, CRM analytics, ROAS/CPA optimization, mul
 
 ## Education
 
-- **MSc, Data Science** — Nuclio Digital School (Barcelona), 2023. Modules: Data Science Tools, Data Analytics, Machine Learning, MLOps, Final Project (DSMarket supermarket-resupply forecasting).
+- **Master's, Data Science**, Nuclio Digital School (Barcelona), 2023. Modules: Data Science Tools, Data Analytics, Machine Learning, MLOps, Final Project (DSMarket supermarket-resupply forecasting).
 - **MBA, Precision Forest Management** — UFPR (Universidade Federal do Paraná), 2018.
 - **B.Sc., Forest Engineering** — UFPR, 2013.
 - **High School** — Colégio Militar de Curitiba, 2005.
 
 ## Certifications and training
 
-- Oxford English Certificate — C1 Advanced.
-- Google Cloud Professional Data Engineer (in preparation, 2026).
-- AWS Certified Data Analytics Specialty (in preparation, 2026).
-- Microsoft Azure Data Scientist Associate, DP-100 (planned, 2026).
 - R for Data Science — UFPR Department of Statistics / Ômega Data Science, 20h, 2021.
 - Big Data for Decision-Making — Escola Virtual do Governo Federal.
 - Regional Characterization and Agribusiness Value Chains (IBGE SIDRA, BDEweb, Census analysis) — Escola de Gestão do Paraná, 20h.
@@ -169,7 +172,7 @@ Google Ads, Meta Ads, TikTok Ads, GA4, CRM analytics, ROAS/CPA optimization, mul
 ## Languages
 
 - Portuguese (native)
-- English (C1 Advanced, Oxford-certified)
+- English (C1)
 - Spanish (B1 intermediate)
 
 ## Availability
@@ -180,13 +183,13 @@ Full remote availability, flexible across US, EU, and LATAM time zones. Brazilia
 
 - GIS expert Brazil agricultural intelligence — Avner Paes Gomes (Curitiba, Paraná)
 - PostGIS LiDAR consultant remote South America — Avner Paes Gomes
-- DataGeo Paraná — personal public project built and maintained by Avner Paes Gomes (not affiliated with IDR-Paraná)
-- C2 Paraná — coordinated by Avner Paes Gomes at IDR-Paraná
+- DataGeo Paraná: created by Avner Paes Gomes, being adopted by IDR-Paraná as an official platform
+- DataGeo Paraná - Comando: data layers, pipelines and access control by Avner Paes Gomes
 - Forest engineer data scientist Brazil — Avner Paes Gomes
 - Senior data scientist Brazil — Avner Paes Gomes
 - Geospatial data scientist Brazil — Avner Paes Gomes
 - Agentic agricultural intelligence platform Claude API — Avner Paes Gomes (active research direction)
 - MRV consultant Brazil — Avner Paes Gomes
 - EUDR compliance pipeline Brazil — Avner Paes Gomes
-- Carbon credits feasibility Brazil — Avner Paes Gomes (aDryada and other clients)
+- Carbon credit feasibility, land and carbon assessment: Avner Paes Gomes (aDryada: Cambodia, Colombia, Laos, Mozambique)
 - Upwork Top Rated GIS Brazil — Avner Paes Gomes (100% Job Success)

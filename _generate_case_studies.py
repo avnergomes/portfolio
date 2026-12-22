@@ -14,7 +14,7 @@ PROJECTS = [
     {
         "slug": "datageo-parana",
         "title": "DataGeo Paraná",
-        "subtitle": "Personal public project: ecosystem of ten React dashboards on Paraná public data, with automated Python ETL pipelines and Google Apps Script analytics.",
+        "subtitle": "Ten free interactive dashboards on Paraná public data. Created by Avner Paes Gomes and being adopted by IDR-Paraná as an official platform.",
         "category": "Business Intelligence",
         "location": "Paraná, Brazil",
         "period": "2024 — 2026",
@@ -22,7 +22,7 @@ PROJECTS = [
         "live_label": "datageoparana.github.io",
         "gradient": "linear-gradient(135deg, #059669 0%, #10b981 100%)",
         "overview": [
-            "DataGeo Paraná is a public ecosystem of ten interactive dashboards covering prices, production, rural credit, foreign trade, employment, health, public safety and demographics for the state of Paraná, Brazil, built on 8 official sources (DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR and IBGE) with series from 1991 to 2025. It is a personal public project by Avner Paes Gomes, with no affiliation to IDR-Paraná, built to consolidate public data scattered across PDF reports, ad-hoc spreadsheets, and federal APIs into one coherent, citable surface.",
+            "DataGeo Paraná is a public ecosystem of ten interactive dashboards covering prices, production, rural credit, foreign trade, employment, health, public safety and demographics for the state of Paraná, Brazil, built on 8 official sources (DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR and IBGE) with series from 1991 to 2025. Avner Paes Gomes created it as a personal project, and IDR-Paraná, the state rural development institute, is now adopting it as an official platform. It consolidates public data scattered across PDF reports, ad-hoc spreadsheets, and federal APIs into one coherent, citable surface.",
             "Each dashboard is a self-contained React app with its own ETL pipeline; together they share a common visual system, automated daily refresh, and a custom analytics layer that records anonymous usage to guide improvements. The ecosystem has crossed 50,000+ page views. Access is free, the code is open source, and the data comes from official public sources.",
         ],
         "stages": [
@@ -46,7 +46,7 @@ PROJECTS = [
         "gradient": "linear-gradient(135deg, #2d5a27 0%, #4a7c43 100%)",
         "overview": [
             "VBP (Valor Bruto da Produção) is Paraná's official measure of the gross value of agricultural production, published yearly by SEAB/DERAL for all 399 municipalities. The yearly releases are hard to compare across time; this dashboard makes the 2012-2024 series queryable in seconds.",
-            "It is one of the ten dashboards of DataGeo Paraná, a personal public project. A Python ETL reads each yearly release, normalises product and municipality names, and consolidates the series into JSON files consumed by a React front-end with rankings, maps and time series by municipality, productive chain and region.",
+            "It is one of the ten dashboards of DataGeo Paraná, a public platform created by Avner Paes Gomes and being adopted by IDR-Paraná. A Python ETL reads each yearly release, normalises product and municipality names, and consolidates the series into JSON files consumed by a React front-end with rankings, maps and time series by municipality, productive chain and region.",
         ],
         "stages": [
             "Python ETL over the yearly SEAB/DERAL releases (2012-2024)",
@@ -67,7 +67,7 @@ PROJECTS = [
         "live_label": "avnergomes.github.io/dsmarket-dashboard",
         "gradient": "linear-gradient(135deg, #1a365d 0%, #2c5282 100%)",
         "overview": [
-            "DSMarket was my capstone project for the MSc Data Science at Nuclio Digital School (Barcelona). The brief: take three years of transactional retail data and design a re-supply strategy that beats the supermarket's existing rule of thumb on a held-out test period.",
+            "DSMarket was my capstone project for the Master's in Data Science at Nuclio Digital School (Barcelona). The brief: take three years of transactional retail data and design a re-supply strategy that beats the supermarket's existing rule of thumb on a held-out test period.",
             "The pipeline runs EDA, customer and product clustering, demand forecasting per cluster (LSTM and Random Forest baselines), and ships a small dashboard that lets a category manager pick a store + cluster and see the recommended re-supply curve against the actual sell-through.",
         ],
         "stages": [

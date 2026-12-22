@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="One operational map of Paraná with 88 data layers, near-real-time monitoring and a fact sheet for every municipality and regional office.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://avnergomes.github.io/portfolio/projects/datageo-comando.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="DataGeo Paraná - Comando: Situation Room for 399 Municipalities | Avner Gomes">
+    <meta property="og:description" content="One operational map of Paraná with 88 data layers, near-real-time monitoring and a fact sheet for every municipality and regional office.">
+    <meta property="og:url" content="https://avnergomes.github.io/portfolio/projects/datageo-comando.html">
+    <meta property="og:image" content="https://avnergomes.github.io/portfolio/assets/og-image.png">
+    <title>DataGeo Paraná - Comando: Situation Room for 399 Municipalities | Avner Gomes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .project-hero { background: linear-gradient(135deg, #0f172a 0%, #0e7490 100%); color: white; padding: 6rem 0 4rem; margin-top: 80px; }
+        .project-hero .container { max-width: 1080px; }
+        .project-hero h1 { font-family: var(--font-display); font-size: 2.75rem; margin-bottom: 1rem; }
+        .project-hero .subtitle { font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem; }
+        .project-meta { display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 2rem; }
+        .meta-item { display: flex; align-items: center; gap: 0.5rem; }
+        .meta-item i { opacity: 0.8; }
+        .project-content { padding: 4rem 0; }
+        .project-content .container { max-width: 1080px; }
+        .content-section { margin-bottom: 3rem; }
+        .content-section h2 { font-family: var(--font-display); font-size: 1.75rem; color: var(--color-primary); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-border); }
+        .content-section p { color: var(--color-text-light); line-height: 1.8; margin-bottom: 1rem; }
+        .content-section ul { list-style: none; padding: 0; }
+        .content-section li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--color-text-light); }
+        .content-section li::before { content: "\f00c"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; color: #0e7490; }
+        .content-section ol { padding-left: 1.25rem; }
+        .content-section ol li { padding-left: 0; color: var(--color-text-light); list-style: decimal; }
+        .content-section ol li::before { content: ""; }
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+        .tech-tag { background: var(--color-bg-alt); color: var(--color-text); padding: 0.5rem 1rem; border-radius: var(--radius-full); font-size: 0.875rem; font-weight: 500; }
+        .highlight-box { background: var(--color-bg-alt); border-left: 4px solid #0e7490; padding: 1.5rem; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin: 1.5rem 0; }
+        .highlight-box p { margin: 0; color: var(--color-text); }
+        .back-link { display: inline-flex; align-items: center; gap: 0.5rem; color: white; opacity: 0.9; margin-bottom: 1rem; font-size: 0.875rem; }
+        .back-link:hover { opacity: 1; color: white; }
+        .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-top: 1rem; }
+        .kpi-card { background: var(--color-bg-alt); padding: 1.25rem; border-radius: var(--radius-md); text-align: center; }
+        .kpi-card .number { font-size: 1.75rem; font-weight: 700; color: #0e7490; }
+        .kpi-card .label { font-size: 0.875rem; color: var(--color-text-light); margin-top: 0.25rem; }
+        .figure { margin: 1.5rem 0; }
+        .figure img { width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: var(--radius-md); display: block; }
+        .figure figcaption { font-size: 0.875rem; color: var(--color-text-light); margin-top: 0.5rem; text-align: center; font-style: italic; }
+        .badge { display: inline-block; padding: 0.25rem 0.6rem; background: rgba(255,255,255,0.2); color: white; border-radius: 999px; font-size: 0.75rem; font-weight: 600; margin-left: 0.5rem; vertical-align: middle; }
+        .cs-note { font-size: 0.875rem; color: var(--color-text-light); font-style: italic; text-align: center; margin-top: 2rem; }
+        @media (max-width: 768px) { .project-hero { padding: 4rem 0 3rem; } .project-hero h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="nav-logo">
+                <picture>
+                    <source srcset="../assets/logo1.webp" type="image/webp" />
+                    <img src="../assets/logo1.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
+                </picture>
+                <span class="logo-text">Avner Gomes</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="../index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="../index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="../index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="language-selector">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="es">ES</button>
+                        <button class="lang-btn" data-lang="pt">PT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
+            <h1><span data-i18n="cs.datageo-comando.title">DataGeo Paraná - Comando: Situation Room for 399 Municipalities</span><span class="badge" data-i18n="cs.ui.badge">Case Study</span></h1>
+            <p class="subtitle" data-i18n="cs.datageo-comando.subtitle">One operational map of Paraná with 88 data layers, near-real-time monitoring and a fact sheet for every municipality and regional office.</p>
+            <div class="project-meta">
+                <div class="meta-item"><i class="fas fa-folder"></i><span data-i18n="cs.datageo-comando.category">Web GIS / Data Platform</span></div>
+                <div class="meta-item"><i class="fas fa-calendar"></i><span>2026</span></div>
+                <div class="meta-item"><i class="fas fa-map-marker-alt"></i><span data-i18n="cs.datageo-comando.location">Paraná, Brazil</span></div>
+                <div class="meta-item"><i class="fas fa-database"></i><span data-i18n="cs.datageo-comando.scale">88 layers, 399 municipalities</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.overview">Project Overview</h2>
+                <p data-i18n="cs.datageo-comando.overview1">Planning teams in Paraná had the data they needed spread over dozens of public portals, each with its own keys, formats and update rhythm. Comando puts it on one screen: agriculture, environment, water, infrastructure, social programs and live monitoring, from fire hotspots and river levels to weather stations and landslide alerts.</p>
+                <p data-i18n="cs.datageo-comando.overview2">The map was the easy part. The work was in the data: coordinates with lost decimal separators, flipped signs and swapped latitude and longitude are checked against the municipality each record declares. Personal data stays behind login, with a signed LGPD consent and an access log.</p>
+                <div class="highlight-box"><p data-i18n="cs.datageo-comando.outcome">The 23 regional offices of IDR-Paraná use it, together with the DataGeo Paraná dashboards, to study their territory and build their 2027 regional plans on data.</p></div>
+            </div>
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.metrics">Key Metrics</h2>
+                <div class="kpi-grid">
+                    <div class="kpi-card"><div class="number">88</div><div class="label" data-i18n="cs.datageo-comando.kpi1">Data layers</div></div>
+                    <div class="kpi-card"><div class="number">399</div><div class="label" data-i18n="cs.datageo-comando.kpi2">Municipal fact sheets</div></div>
+                    <div class="kpi-card"><div class="number">23</div><div class="label" data-i18n="cs.datageo-comando.kpi3">Regional offices</div></div>
+                    <div class="kpi-card"><div class="number">539,477</div><div class="label" data-i18n="cs.datageo-comando.kpi4">Active rural registry (CAR) properties</div></div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.method">Methodology</h2>
+                <ol>
+                    <li data-i18n="cs.datageo-comando.method1">Collect public sources with scheduled ETL functions and Python builders, and store them in Postgres with row-level security.</li>
+                    <li data-i18n="cs.datageo-comando.method2">Normalise municipality keys and test every point against its declared municipality before it reaches the map.</li>
+                    <li data-i18n="cs.datageo-comando.method3">Move the map engine from CesiumJS to MapLibre GL JS.</li>
+                    <li data-i18n="cs.datageo-comando.method4">Separate personal data into private storage and hide it from external accounts.</li>
+                </ol>
+            </div>
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.tech">Technologies</h2>
+                <div class="tech-stack">
+                    <span class="tech-tag">MapLibre GL JS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Supabase (Postgres, RLS)</span>
+                    <span class="tech-tag">Edge Functions</span>
+                    <span class="tech-tag">pg_cron</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">GitHub Actions</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.deliverables">Deliverables</h2>
+                <ul>
+                    <li data-i18n="cs.datageo-comando.deliverables1">Situation-room web map with login</li>
+                    <li data-i18n="cs.datageo-comando.deliverables2">Fact sheets by municipality and regional office</li>
+                    <li data-i18n="cs.datageo-comando.deliverables3">Scheduled data pipelines</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2 data-i18n="cs.ui.limits">Known Limits</h2>
+                <ul>
+                    <li data-i18n="cs.datageo-comando.limits1">The interface is built on God&#x27;s Eye View, an open-source project by Bilawal Sidhu (MIT). My work is the data layers, pipelines, access control and the map engine migration.</li>
+                    <li data-i18n="cs.datageo-comando.limits2">Access requires an account.</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn btn-primary"><i class="fas fa-arrow-left"></i><span data-i18n="cs.ui.back">Back to Projects</span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-mark">
+                        <picture>
+                            <source srcset="../assets/logo2.webp" type="image/webp" />
+                            <img src="../assets/logo2.png" alt="Avner Gomes" class="logo-img" width="32" height="32" />
+                        </picture>
+                        Avner Gomes
+                    </div>
+                    <p>Forest Engineer & Data Scientist</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/avnergomes" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/avnergomes" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:avnergomes@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Avner Gomes. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script src="../js/translations.js"></script>
+    <script src="../js/translations-cs2026.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

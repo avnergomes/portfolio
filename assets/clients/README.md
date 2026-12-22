@@ -21,11 +21,8 @@ text wordmark instead — no broken images.
 | Sequoia Highland Camp | `sequoia-highland-camp.svg` |
 | Doggy Dates | `doggy-dates.svg` |
 | KOBE Interior Fabrics | `kobe-interior-fabrics.svg` |
-| One Amazon Foundation | `one-amazon.svg` |
 | Deep Grain | `deep-grain.svg` |
 | Flai Data | `flai-data.svg` |
-| QatarEnergy | `qatarenergy.svg` |
-| Rebel Group | `rebel-group.svg` |
 | Green Circle | `green-circle.svg` |
 | Ventura Pet | `ventura-pet.svg` |
 

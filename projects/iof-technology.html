@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="IOF Technology Framework - Geospatial data pipeline for forest monitoring and carbon verification in the Amazon basin">
+    <meta name="description" content="Data pipeline design for a 29-indicator forest monitoring, reporting and verification (MRV) framework in the Amazon basin.">
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://avnergomes.github.io/portfolio/projects/iof-technology.html">
-    <title>IOF Technology Framework | Avner Gomes</title>
+    <title>Amazon Forest MRV Framework | Avner Gomes</title>
 
     <!-- Open Graph -->
-    <meta property="og:title" content="IOF Technology Framework - One Amazon">
-    <meta property="og:description" content="Comprehensive geospatial data framework for environmental monitoring across forest ecosystems">
+    <meta property="og:title" content="Amazon Forest MRV Framework">
+    <meta property="og:description" content="Data pipeline design for a 29-indicator forest MRV framework in the Amazon basin.">
     <meta property="og:type" content="article">
 
     <!-- Fonts -->
@@ -213,8 +213,8 @@
                 <i class="fas fa-arrow-left"></i>
                 <span data-i18n="project.backToProjects">Back to Projects</span>
             </a>
-            <h1 data-i18n="projectIOF.title">IOF Technology Framework - One Amazon</h1>
-            <p class="subtitle" data-i18n="projectIOF.heroDesc">Comprehensive geospatial data framework for environmental monitoring, carbon verification, and biodiversity tracking across Amazon forest ecosystems.</p>
+            <h1 data-i18n="projectIOF.title">Amazon Forest MRV Framework</h1>
+            <p class="subtitle" data-i18n="projectIOF.heroDesc">Design of the data pipeline behind a monitoring, reporting and verification (MRV) framework for Amazon forests.</p>
 
             <div class="project-meta">
                 <div class="meta-item">
@@ -240,11 +240,11 @@
             <!-- Overview -->
             <div class="content-section">
                 <h2 data-i18n="project.overview">Project Overview</h2>
-                <p data-i18n="projectIOF.overview1">The Internet of Forests (IoF) is a comprehensive geospatial data framework designed to monitor, report, and verify (MRV) environmental conditions across forest ecosystems. The project integrates multiple satellite data sources with blockchain-based provenance for EUDR compliance and carbon credit verification.</p>
-                <p data-i18n="projectIOF.overview2">Working with One Amazon Foundation and AECOM, I developed the complete data ingestion pipeline architecture, processing 200+ geospatial layers from multiple sources and standardizing outputs to a hectare-grid model with uncertainty quantification.</p>
+                <p data-i18n="projectIOF.overview1">A forest conservation initiative needed a common way to measure forest, water, fire, soil and biodiversity from satellite data, so that each number in a report could be traced back to its source.</p>
+                <p data-i18n="projectIOF.overview2">I designed the ingestion pipeline in Python, Google Earth Engine and PostGIS, wrote the processing notebooks for five data sources, and specified how their outputs meet on a one-hectare grid.</p>
 
                 <div class="highlight-box">
-                    <p data-i18n="projectIOF.highlight">Supporting 29 environmental KPIs across 6 thematic groups, enabling Nature Positive Framework indicators for conservation programs covering 100,000+ hectares.</p>
+                    <p data-i18n="projectIOF.highlight">The framework defines 29 indicators in 6 themes. My part was the pipeline design and the data processing; credit verification was not in scope.</p>
                 </div>
             </div>
 
@@ -253,16 +253,16 @@
                 <h2 data-i18n="project.keyMetrics">Key Metrics</h2>
                 <div class="kpi-grid">
                     <div class="kpi-card">
-                        <div class="number">200+</div>
-                        <div class="label" data-i18n="projectIOF.metric1">Geospatial Layers</div>
+                        <div class="number">1 ha</div>
+                        <div class="label" data-i18n="projectIOF.metric1">Analysis grid</div>
                     </div>
                     <div class="kpi-card">
                         <div class="number">29</div>
-                        <div class="label" data-i18n="projectIOF.metric2">Environmental KPIs</div>
+                        <div class="label" data-i18n="projectIOF.metric2">Indicators in the framework</div>
                     </div>
                     <div class="kpi-card">
-                        <div class="number">100k+</div>
-                        <div class="label" data-i18n="projectIOF.metric3">Hectares Monitored</div>
+                        <div class="number">6</div>
+                        <div class="label" data-i18n="projectIOF.metric3">Themes</div>
                     </div>
                     <div class="kpi-card">
                         <div class="number">5</div>
@@ -277,7 +277,7 @@
 
                 <h3 data-i18n="projectIOF.dataIntegration">Data Integration Pipeline</h3>
                 <ul>
-                    <li data-i18n="projectIOF.tech1">WHISP (FAO/OpenForis) integration for 200+ geospatial variables via Google Earth Engine</li>
+                    <li data-i18n="projectIOF.tech1">WHISP (FAO/OpenForis) variables via Google Earth Engine</li>
                     <li data-i18n="projectIOF.tech2">CHIRPS precipitation data processing with zonal statistics calculation</li>
                     <li data-i18n="projectIOF.tech3">WaPOR evapotranspiration and water productivity analysis</li>
                     <li data-i18n="projectIOF.tech4">ESRI Land Cover time series for change detection (2017-2024)</li>
@@ -294,8 +294,8 @@
                     <li data-i18n="projectIOF.kpi6">Biodiversity: Intactness index calculations</li>
                 </ul>
 
-                <h3 data-i18n="projectIOF.blockchain">Blockchain Integration</h3>
-                <p data-i18n="projectIOF.blockchainDesc">Implemented provenance-by-design architecture using IPFS for storage and Ethereum smart contracts for immutable proof anchoring, ensuring EUDR compliance and carbon credit integrity.</p>
+                <h3 data-i18n="projectIOF.blockchain">Data Provenance</h3>
+                <p data-i18n="projectIOF.blockchainDesc">The design records the origin of each dataset, with IPFS for storage and an Ethereum contract to anchor the proof. This part was specified, not deployed.</p>
             </div>
 
             <!-- Technologies Used -->
@@ -319,9 +319,9 @@
             <div class="content-section">
                 <h2 data-i18n="project.deliverables">Deliverables</h2>
                 <ul>
-                    <li data-i18n="projectIOF.del1">Automated data ingestion pipelines for 5 satellite data sources</li>
-                    <li data-i18n="projectIOF.del2">Standardized hectare-grid outputs with uncertainty quantification</li>
-                    <li data-i18n="projectIOF.del3">KPI calculation modules for 29 environmental indicators</li>
+                    <li data-i18n="projectIOF.del1">Processing notebooks for five data sources</li>
+                    <li data-i18n="projectIOF.del2">Specification of the one-hectare grid</li>
+                    <li data-i18n="projectIOF.del3">Definitions for 29 environmental indicators</li>
                     <li data-i18n="projectIOF.del4">Technical documentation and architecture specifications</li>
                     <li data-i18n="projectIOF.del5">Smart contract design for data provenance anchoring</li>
                 </ul>
